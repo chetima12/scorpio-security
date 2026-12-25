@@ -1,0 +1,254 @@
+{
+  "Metadata": {
+    "title": "SCORPIO SARL | Professional Security and Protection",
+    "description": "SCORPIO SARL provides professional security, surveillance and protection solutions for businesses and individuals in Cameroon."
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About us",
+    "services": "Our services",
+    "projects": "Projects",
+    "contact": "Contact",
+    "quote": "Request a quote"
+  },
+  "Hero": {
+    "eyebrow": "EXPERTISE • PROTECTION • TRUST",
+    "title": "Your security,",
+    "titleAccent": "our priority.",
+    "description": "Professional human and technological security solutions to protect your property, business and events.",
+    "primaryAction": "Explore our services",
+    "secondaryAction": "Contact us",
+    "availability": "Available 24/7"
+  },
+  "Trust": {
+    "title": "Security demands uncompromising expertise.",
+    "description": "We put prevention, vigilance and professionalism at the heart of every assignment."
+  },
+  "Services": {
+    "eyebrow": "OUR AREAS OF EXPERTISE",
+    "title": "Protection tailored to every need.",
+    "description": "Complementary services designed to meet the security needs of businesses, institutions and individuals.",
+    "physical": "Physical security and guarding",
+    "physicalDescription": "Guarding, access control, site surveillance and canine security.",
+    "prevention": "Prevention and response",
+    "preventionDescription": "Fire prevention, alarm systems, alarm verification and first aid.",
+    "events": "Event security and close protection",
+    "eventsDescription": "Event security, VIP protection and personalized assistance.",
+    "electronic": "Electronic security solutions",
+    "electronicDescription": "Video surveillance, remote monitoring and remote security solutions.",
+    "learnMore": "Learn more"
+  },
+  "Commitments": {
+    "eyebrow": "OUR COMMITMENTS",
+    "title": "Trust is built on the ground.",
+    "professionalism": "Professionalism",
+    "responsiveness": "Responsiveness",
+    "discretion": "Discretion",
+    "reliability": "Reliability"
+  },
+  "CTA": {
+    "title": "Let's talk about your security.",
+    "description": "Every environment has specific security challenges. Tell us about your needs and let's build the right solution.",
+    "action": "Talk to our team"
+  },
+  "Footer": {
+    "description": "Your partner in security, surveillance and protection in Cameroon.",
+    "navigation": "Navigation",
+    "services": "Expertise",
+    "contact": "Contact",
+    "copyright": "All rights reserved."
+  },
+  "ServicesPage": {
+    "metaTitle": "Our Services | SCORPIO SARL",
+    "metaDescription": "Discover SCORPIO SARL's security, prevention, event protection and electronic surveillance solutions.",
+    "eyebrow": "OUR AREAS OF EXPERTISE",
+    "title": "Security solutions tailored to your needs.",
+    "intro": "SCORPIO SARL supports you with security, prevention and protection services designed to safeguard people, property and business activities.",
+    "home": "Home",
+    "breadcrumb": "Our Services",
+    "overviewEyebrow": "WHAT WE DO",
+    "overviewTitle": "A comprehensive approach to security.",
+    "overviewDescription": "From on-site security personnel to electronic systems, we provide complementary solutions tailored to each environment.",
+    "included": "OUR SERVICES",
+    "physical": {
+      "title": "Physical Security and Surveillance",
+      "description": "The presence of security personnel helps protect people, property and access points across your premises.",
+      "items": {
+        "guarding": "Security guarding and site surveillance",
+        "access": "Access control and screening",
+        "stores": "Retail and commercial premises security",
+        "canine": "Canine security services"
+      }
+    },
+    "prevention": {
+      "title": "Prevention and Response",
+      "description": "Prevention measures and response capabilities designed to help address potential risks.",
+      "items": {
+        "fire": "Fire prevention and SSIAP safety services",
+        "alarms": "Alarm system installation and management",
+        "verification": "Alarm verification and assessment",
+        "firstAid": "First aid and assistance"
+      }
+    },
+    "events": {
+      "title": "Event Security and Close Protection",
+      "description": "Security support tailored to events, individuals and sensitive travel arrangements.",
+      "items": {
+        "events": "Event security",
+        "bodyguard": "Close protection",
+        "vip": "VIP protection and escort services"
+      }
+    },
+    "electronic": {
+      "title": "Electronic Security",
+      "description": "Electronic surveillance equipment designed to improve visibility and control across your facilities.",
+      "items": {
+        "cctv": "CCTV and video surveillance",
+        "monitoring": "24/7 remote monitoring"
+      }
+    },
+    "commitmentEyebrow": "LET'S TALK ABOUT YOUR SECURITY",
+    "commitmentTitle": "Let's build a solution that works for you.",
+    "commitmentDescription": "Every environment has specific security requirements. Let's discuss your needs and identify the most suitable services.",
+    "quote": "Request a Quote"
+  },
+  "AboutPage": {
+    "metaTitle": "About Us | SCORPIO SARL",
+    "metaDescription": "Discover SCORPIO SARL, its commitments, values and locations in Cameroon.",
+    "eyebrow": "WHO WE ARE",
+    "title": "Security for your peace of mind.",
+    "intro": "SCORPIO SARL provides surveillance, prevention and protection services to support businesses, organizations and individuals.",
+    "home": "Home",
+    "breadcrumb": "About Us",
+    "storyEyebrow": "OUR IDENTITY",
+    "storyTitle": "A committed approach to security.",
+    "storyParagraphOne": "Security is essential to protecting people, property and business activities. SCORPIO SARL operates across several security fields to address a variety of needs.",
+    "storyParagraphTwo": "Our services cover physical surveillance, risk prevention, event security and electronic security. Every request deserves an approach suited to its environment.",
+    "missionTitle": "Our mission",
+    "missionDescription": "To contribute to the protection of people and property through security solutions adapted to identified needs.",
+    "valuesEyebrow": "OUR PRINCIPLES",
+    "valuesTitle": "The values behind our commitments.",
+    "valuesDescription": "Essential principles for building trust and addressing every security requirement.",
+    "values": {
+      "integrity": {
+        "title": "Integrity",
+        "description": "Act with honesty, responsibility and respect for our commitments."
+      },
+      "vigilance": {
+        "title": "Vigilance",
+        "description": "Maintain constant attention to risks and situations that may require intervention."
+      },
+      "commitment": {
+        "title": "Commitment",
+        "description": "Consider each client's needs and seek appropriate solutions."
+      },
+      "respect": {
+        "title": "Respect",
+        "description": "Put human dignity, discretion and respect for rules at the heart of our work."
+      }
+    },
+    "locationsEyebrow": "OUR PRESENCE",
+    "locationsTitle": "Three locations in Cameroon.",
+    "locationsDescription": "SCORPIO SARL lists locations in Douala, Kribi and Yaoundé.",
+    "locations": {
+      "douala": {
+        "city": "Douala",
+        "area": "Industrial Zone (ZI)"
+      },
+      "kribi": {
+        "city": "Kribi",
+        "area": "Mpangou"
+      },
+      "yaounde": {
+        "city": "Yaoundé",
+        "area": "Olombé"
+      }
+    },
+    "ctaEyebrow": "YOUR SECURITY",
+    "ctaTitle": "Let's discuss your needs.",
+    "ctaDescription": "Tell us about your environment and expectations so we can explore a suitable solution.",
+    "ctaButton": "Contact Us"
+  },
+  "ContactPage": {
+    "metaTitle": "Contact | SCORPIO SARL",
+    "metaDescription": "Contact SCORPIO SARL for security, guarding and protection services in Cameroon.",
+    "eyebrow": "Let's talk about your security",
+    "title": "Contact our team",
+    "intro": "Do you need security services or more information? Our team is ready to hear from you.",
+    "breadcrumb": "Contact",
+    "infoEyebrow": "Our contact details",
+    "infoTitle": "Let's stay in touch",
+    "infoDescription": "Reach us by phone or email. We will be happy to discuss your requirements.",
+    "phoneTitle": "Phone",
+    "emailTitle": "Email",
+    "locationsTitle": "Our locations",
+    "locationsDescription": "Find SCORPIO SARL in three cities across Cameroon.",
+    "formEyebrow": "Your enquiry",
+    "formTitle": "Send us a message",
+    "formDescription": "Complete this form. Your message will be prepared in WhatsApp so you can send it to us.",
+    "nameLabel": "Full name",
+    "namePlaceholder": "Your name",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "subjectLabel": "Subject",
+    "subjectPlaceholder": "How can we help you?",
+    "messageLabel": "Your message",
+    "messagePlaceholder": "Tell us what you need...",
+    "submit": "Continue on WhatsApp",
+    "whatsappNote": "No message is sent automatically. WhatsApp will open so you can review and send your enquiry.",
+    "required": "Please complete all fields.",
+    "home": "Home"
+  },
+  "ProjectsPage": {
+    "metaTitle": "Our Areas of Operation | SCORPIO SARL",
+    "metaDescription": "Explore SCORPIO SARL's areas of operation: guarding, event security, protection and video surveillance in Cameroon.",
+    "eyebrow": "Our areas of operation",
+    "title": "Security adapted to every environment",
+    "intro": "Guarding, prevention and protection services designed around the needs of businesses, retail spaces and event organisers.",
+    "breadcrumb": "Projects",
+    "overviewEyebrow": "Our areas of activity",
+    "overviewTitle": "Solutions for different environments",
+    "overviewDescription": "SCORPIO SARL offers a range of services to support organisations in protecting people, property and business activities.",
+    "commercial": {
+      "title": "Businesses and professional sites",
+      "description": "Professional premises monitoring, access control and security officer presence to help protect facilities and people.",
+      "tag": "Guarding"
+    },
+    "retail": {
+      "title": "Retail stores and shops",
+      "description": "Security arrangements for retail spaces, access management and incident prevention.",
+      "tag": "Retail security"
+    },
+    "events": {
+      "title": "Events and close protection",
+      "description": "Event security support, access management and close protection services based on stated requirements.",
+      "tag": "Protection"
+    },
+    "electronic": {
+      "title": "Video and remote surveillance",
+      "description": "Video surveillance and remote monitoring solutions to support the supervision of spaces and facilities.",
+      "tag": "Electronic security"
+    },
+    "prevention": {
+      "title": "Fire prevention and assistance",
+      "description": "Fire prevention services, alarm system monitoring and first-response assistance.",
+      "tag": "Prevention"
+    },
+    "canine": {
+      "title": "Canine security",
+      "description": "Security services involving canine officers for selected environments requiring an appropriate arrangement.",
+      "tag": "Specialised guarding"
+    },
+    "approachEyebrow": "Our approach",
+    "approachTitle": "Understanding your needs before defining an arrangement",
+    "approachDescription": "Every environment has its own challenges. Understanding your requirements helps identify the security services to consider.",
+    "stepOne": "Discussing and understanding your needs",
+    "stepTwo": "Assessing the environment and its constraints",
+    "stepThree": "Proposing an appropriate arrangement",
+    "ctaEyebrow": "Your project",
+    "ctaTitle": "Let's discuss your security requirements",
+    "ctaDescription": "Contact our team to describe your environment and discuss the services that may be suitable.",
+    "ctaButton": "Contact us",
+    "home": "Home"
+  }
+}

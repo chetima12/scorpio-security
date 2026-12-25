@@ -1,0 +1,254 @@
+{
+  "Metadata": {
+    "title": "SCORPIO SARL | Sécurité et protection professionnelle",
+    "description": "SCORPIO SARL accompagne les entreprises et les particuliers avec des solutions professionnelles de sécurité, surveillance et protection au Cameroun."
+  },
+  "Navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Nos services",
+    "projects": "Réalisations",
+    "contact": "Contact",
+    "quote": "Demander un devis"
+  },
+  "Hero": {
+    "eyebrow": "EXPERTISE • PROTECTION • CONFIANCE",
+    "title": "Votre sécurité,",
+    "titleAccent": "notre priorité.",
+    "description": "Des solutions de sécurité professionnelles, humaines et technologiques pour protéger vos biens, vos activités et vos événements.",
+    "primaryAction": "Découvrir nos services",
+    "secondaryAction": "Nous contacter",
+    "availability": "Disponibilité 24h/24 • 7j/7"
+  },
+  "Trust": {
+    "title": "La sécurité exige une expertise sans compromis.",
+    "description": "Nous plaçons la prévention, la vigilance et le professionnalisme au cœur de chaque mission."
+  },
+  "Services": {
+    "eyebrow": "NOS DOMAINES D'EXPERTISE",
+    "title": "Une protection adaptée à chaque besoin.",
+    "description": "Des prestations complémentaires pour répondre aux enjeux de sécurité des entreprises, des institutions et des particuliers.",
+    "physical": "Surveillance et sécurité physique",
+    "physicalDescription": "Gardiennage, contrôle d'accès, surveillance de sites et sécurité cynophile.",
+    "prevention": "Prévention et intervention",
+    "preventionDescription": "Prévention incendie, systèmes d'alarme, levée de doute et secourisme.",
+    "events": "Événementiel et protection rapprochée",
+    "eventsDescription": "Sécurisation d'événements, protection VIP et accompagnement personnalisé.",
+    "electronic": "Solutions de sécurité électronique",
+    "electronicDescription": "Vidéosurveillance, télésurveillance et solutions de surveillance à distance.",
+    "learnMore": "En savoir plus"
+  },
+  "Commitments": {
+    "eyebrow": "NOS ENGAGEMENTS",
+    "title": "La confiance se construit sur le terrain.",
+    "professionalism": "Professionnalisme",
+    "responsiveness": "Réactivité",
+    "discretion": "Discrétion",
+    "reliability": "Fiabilité"
+  },
+  "CTA": {
+    "title": "Parlons de votre sécurité.",
+    "description": "Chaque environnement présente des enjeux spécifiques. Échangeons sur vos besoins et construisons une solution adaptée.",
+    "action": "Parler à notre équipe"
+  },
+  "Footer": {
+    "description": "Votre partenaire en sécurité, surveillance et protection au Cameroun.",
+    "navigation": "Navigation",
+    "services": "Expertises",
+    "contact": "Contact",
+    "copyright": "Tous droits réservés."
+  },
+  "ServicesPage": {
+    "metaTitle": "Nos services | SCORPIO SARL",
+    "metaDescription": "Découvrez les solutions de surveillance, de prévention, de protection événementielle et de sécurité électronique de SCORPIO SARL.",
+    "eyebrow": "NOS DOMAINES D'EXPERTISE",
+    "title": "Des solutions de sécurité adaptées à vos besoins.",
+    "intro": "SCORPIO SARL vous accompagne avec des prestations de surveillance, de prévention et de protection conçues pour sécuriser vos personnes, vos biens et vos activités.",
+    "home": "Accueil",
+    "breadcrumb": "Nos services",
+    "overviewEyebrow": "NOTRE SAVOIR-FAIRE",
+    "overviewTitle": "Une approche globale de la sécurité.",
+    "overviewDescription": "De la présence humaine aux dispositifs électroniques, nous proposons des solutions complémentaires adaptées à chaque environnement.",
+    "included": "NOS PRESTATIONS",
+    "physical": {
+      "title": "Surveillance et sécurité physique",
+      "description": "La présence d'agents de sécurité contribue à protéger les personnes, les biens et les accès de vos sites.",
+      "items": {
+        "guarding": "Gardiennage et surveillance des sites",
+        "access": "Contrôle des accès et filtrage",
+        "stores": "Sécurité des magasins et espaces commerciaux",
+        "canine": "Intervention d'agents cynophiles"
+      }
+    },
+    "prevention": {
+      "title": "Prévention et intervention",
+      "description": "Des dispositifs de prévention et une capacité de réaction pour mieux faire face aux situations à risque.",
+      "items": {
+        "fire": "Prévention incendie et sécurité SSIAP",
+        "alarms": "Installation et gestion de systèmes d'alarme",
+        "verification": "Vérification et levée de doute",
+        "firstAid": "Premiers secours et assistance"
+      }
+    },
+    "events": {
+      "title": "Événementiel et protection rapprochée",
+      "description": "Un accompagnement sécuritaire adapté aux événements, aux personnalités et aux déplacements sensibles.",
+      "items": {
+        "events": "Sécurisation des événements",
+        "bodyguard": "Protection rapprochée",
+        "vip": "Accompagnement et protection VIP"
+      }
+    },
+    "electronic": {
+      "title": "Sécurité électronique",
+      "description": "Des équipements de surveillance électronique pour renforcer la visibilité et le contrôle de vos installations.",
+      "items": {
+        "cctv": "Vidéosurveillance et caméras CCTV",
+        "monitoring": "Télésurveillance et suivi 24h/24"
+      }
+    },
+    "commitmentEyebrow": "PARLONS DE VOTRE SÉCURITÉ",
+    "commitmentTitle": "Construisons ensemble une solution adaptée.",
+    "commitmentDescription": "Chaque environnement présente des enjeux spécifiques. Échangeons sur vos besoins afin d'identifier les prestations les plus pertinentes.",
+    "quote": "Demander un devis"
+  },
+  "AboutPage": {
+    "metaTitle": "À propos | SCORPIO SARL",
+    "metaDescription": "Découvrez SCORPIO SARL, ses engagements, ses valeurs et ses implantations au Cameroun.",
+    "eyebrow": "QUI SOMMES-NOUS ?",
+    "title": "La sécurité au service de votre tranquillité.",
+    "intro": "SCORPIO SARL propose des solutions de surveillance, de prévention et de protection pour accompagner les entreprises, les organisations et les particuliers.",
+    "home": "Accueil",
+    "breadcrumb": "À propos",
+    "storyEyebrow": "NOTRE IDENTITÉ",
+    "storyTitle": "Une approche engagée de la sécurité.",
+    "storyParagraphOne": "La sécurité est un enjeu essentiel pour la protection des personnes, des biens et des activités. SCORPIO SARL intervient dans différents domaines de la sécurité afin de répondre à des besoins variés.",
+    "storyParagraphTwo": "Nos prestations couvrent la surveillance physique, la prévention des risques, la protection événementielle et la sécurité électronique. Chaque demande mérite une attention adaptée à son environnement.",
+    "missionTitle": "Notre mission",
+    "missionDescription": "Contribuer à la protection des personnes et des biens grâce à des solutions de sécurité adaptées aux besoins exprimés.",
+    "valuesEyebrow": "NOS PRINCIPES",
+    "valuesTitle": "Les valeurs qui guident nos engagements.",
+    "valuesDescription": "Des principes essentiels pour construire une relation de confiance et accompagner chaque besoin de sécurité.",
+    "values": {
+      "integrity": {
+        "title": "Intégrité",
+        "description": "Agir avec honnêteté, responsabilité et respect des engagements."
+      },
+      "vigilance": {
+        "title": "Vigilance",
+        "description": "Accorder une attention constante aux risques et aux situations nécessitant une intervention."
+      },
+      "commitment": {
+        "title": "Engagement",
+        "description": "Prendre en considération les besoins de chaque client et rechercher des réponses adaptées."
+      },
+      "respect": {
+        "title": "Respect",
+        "description": "Placer la dignité des personnes, la discrétion et le respect des règles au cœur des interventions."
+      }
+    },
+    "locationsEyebrow": "NOTRE PRÉSENCE",
+    "locationsTitle": "Trois implantations au Cameroun.",
+    "locationsDescription": "SCORPIO SARL indique des implantations à Douala, Kribi et Yaoundé.",
+    "locations": {
+      "douala": {
+        "city": "Douala",
+        "area": "Zone industrielle (ZI)"
+      },
+      "kribi": {
+        "city": "Kribi",
+        "area": "Mpangou"
+      },
+      "yaounde": {
+        "city": "Yaoundé",
+        "area": "Olombé"
+      }
+    },
+    "ctaEyebrow": "VOTRE SÉCURITÉ",
+    "ctaTitle": "Échangeons sur vos besoins.",
+    "ctaDescription": "Présentez-nous votre environnement et vos attentes afin que nous puissions étudier une solution adaptée.",
+    "ctaButton": "Nous contacter"
+  },
+  "ContactPage": {
+    "metaTitle": "Contact | SCORPIO SARL",
+    "metaDescription": "Contactez SCORPIO SARL pour vos besoins en sécurité, surveillance et protection au Cameroun.",
+    "eyebrow": "Parlons de votre sécurité",
+    "title": "Contactez notre équipe",
+    "intro": "Vous avez un besoin en sécurité ou souhaitez obtenir des renseignements ? Notre équipe est à votre écoute.",
+    "breadcrumb": "Contact",
+    "infoEyebrow": "Nos coordonnées",
+    "infoTitle": "Restons en contact",
+    "infoDescription": "Contactez-nous par téléphone ou par e-mail. Nous serons heureux d'échanger sur vos besoins.",
+    "phoneTitle": "Téléphone",
+    "emailTitle": "E-mail",
+    "locationsTitle": "Nos implantations",
+    "locationsDescription": "Retrouvez SCORPIO SARL dans trois villes du Cameroun.",
+    "formEyebrow": "Votre demande",
+    "formTitle": "Écrivez-nous",
+    "formDescription": "Remplissez ce formulaire. Votre message sera préparé dans WhatsApp afin que vous puissiez nous l'envoyer.",
+    "nameLabel": "Nom complet",
+    "namePlaceholder": "Votre nom",
+    "emailLabel": "Adresse e-mail",
+    "emailPlaceholder": "vous@exemple.com",
+    "subjectLabel": "Objet de votre demande",
+    "subjectPlaceholder": "Comment pouvons-nous vous aider ?",
+    "messageLabel": "Votre message",
+    "messagePlaceholder": "Décrivez votre besoin...",
+    "submit": "Continuer sur WhatsApp",
+    "whatsappNote": "Aucun message n'est envoyé automatiquement. WhatsApp s'ouvrira pour vous permettre de vérifier et d'envoyer votre demande.",
+    "required": "Veuillez remplir tous les champs.",
+    "home": "Accueil"
+  },
+  "ProjectsPage": {
+    "metaTitle": "Nos domaines d'intervention | SCORPIO SARL",
+    "metaDescription": "Découvrez les domaines d'intervention de SCORPIO SARL : surveillance, sécurité événementielle, protection et vidéosurveillance au Cameroun.",
+    "eyebrow": "Nos domaines d'intervention",
+    "title": "La sécurité adaptée à chaque environnement",
+    "intro": "Des prestations de surveillance, de prévention et de protection pensées pour répondre aux besoins des entreprises, des commerces et des organisateurs d'événements.",
+    "breadcrumb": "Réalisations",
+    "overviewEyebrow": "Nos secteurs d'activité",
+    "overviewTitle": "Des solutions pour différents environnements",
+    "overviewDescription": "SCORPIO SARL propose plusieurs domaines de services pour accompagner les organisations dans la protection de leurs personnes, de leurs biens et de leurs activités.",
+    "commercial": {
+      "title": "Entreprises et sites professionnels",
+      "description": "Surveillance des locaux professionnels, contrôle des accès et présence d'agents de sécurité pour contribuer à la protection des installations et des personnes.",
+      "tag": "Surveillance"
+    },
+    "retail": {
+      "title": "Commerces et magasins",
+      "description": "Dispositifs de surveillance adaptés aux espaces commerciaux, à la gestion des accès et à la prévention des incidents.",
+      "tag": "Sécurité commerciale"
+    },
+    "events": {
+      "title": "Événements et protection rapprochée",
+      "description": "Accompagnement sécuritaire des événements, gestion des accès et prestations de protection rapprochée selon les besoins exprimés.",
+      "tag": "Protection"
+    },
+    "electronic": {
+      "title": "Vidéosurveillance et télésurveillance",
+      "description": "Solutions de vidéosurveillance et de suivi à distance pour contribuer à la surveillance des espaces et des installations.",
+      "tag": "Sécurité électronique"
+    },
+    "prevention": {
+      "title": "Prévention incendie et assistance",
+      "description": "Prestations de prévention incendie, surveillance des dispositifs d'alarme et assistance de première intervention.",
+      "tag": "Prévention"
+    },
+    "canine": {
+      "title": "Surveillance cynophile",
+      "description": "Prestations de surveillance avec agents cynophiles pour certains environnements nécessitant un dispositif adapté.",
+      "tag": "Surveillance spécialisée"
+    },
+    "approachEyebrow": "Notre approche",
+    "approachTitle": "Comprendre vos besoins avant de définir le dispositif",
+    "approachDescription": "Chaque environnement présente des enjeux particuliers. L'identification de vos besoins permet d'orienter les prestations de sécurité à envisager.",
+    "stepOne": "Échange et compréhension du besoin",
+    "stepTwo": "Identification de l'environnement et des contraintes",
+    "stepThree": "Proposition d'un dispositif adapté",
+    "ctaEyebrow": "Votre projet",
+    "ctaTitle": "Parlons de vos besoins en sécurité",
+    "ctaDescription": "Contactez notre équipe pour présenter votre environnement et échanger sur les prestations envisageables.",
+    "ctaButton": "Nous contacter",
+    "home": "Accueil"
+  }
+}
