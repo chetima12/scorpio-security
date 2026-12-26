@@ -8,7 +8,6 @@ import {routing} from '@/i18n/routing';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import WhatsAppButton from '@/components/common/WhatsAppButton';
-import '../globals.css';
 
 type Props = {
   children: React.ReactNode;
@@ -59,26 +58,22 @@ export default async function LocaleLayout({children, params}: Props) {
   };
 
   return (
-    <html lang={locale} data-scroll-behavior="smooth">
-      <body>
-        <NextIntlClientProvider messages={messages}>
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify(structuredData).replace(/</g, '\\u003c')
-            }}
-          />
-          <a href="#main-content" className="skip-link">
-            {locale === 'fr' ? 'Aller au contenu principal' : 'Skip to main content'}
-          </a>
-          <Header locale={locale} />
-          <main id="main-content" tabIndex={-1}>
-            {children}
-          </main>
-          <Footer locale={locale} />
-          <WhatsAppButton locale={locale} />
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <NextIntlClientProvider messages={messages}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c')
+        }}
+      />
+      <a href="#main-content" className="skip-link">
+        {locale === 'fr' ? 'Aller au contenu principal' : 'Skip to main content'}
+      </a>
+      <Header locale={locale} />
+      <main id="main-content" tabIndex={-1}>
+        {children}
+      </main>
+      <Footer locale={locale} />
+      <WhatsAppButton locale={locale} />
+    </NextIntlClientProvider>
   );
 }

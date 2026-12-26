@@ -1,48 +1,27 @@
-import type {NextConfig} from 'next';
+import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/request.ts');
 
-const securityHeaders = [
-  {
-    key: 'X-Content-Type-Options',
-    value: 'nosniff'
-  },
-  {
-    key: 'X-Frame-Options',
-    value: 'SAMEORIGIN'
-  },
-  {
-    key: 'Referrer-Policy',
-    value: 'strict-origin-when-cross-origin'
-  },
-  {
-    key: 'Permissions-Policy',
-    value: 'camera=(), microphone=(), geolocation=()'
-  }
-];
-
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: 'export',
+  trailingSlash: true,
 
-  async headers() {
-    return [
-      {
-        source: '/:path*',
-        headers: securityHeaders
-      }
-    ];
+  cacheComponents: false,
+  partialPrefetching: false,
+
+  images: {
+    unoptimized: true,
   },
 
   turbopack: {
     rules: {
       '*.css': {
         loaders: ['@tailwindcss/turbopack'],
-        as: '*.css'
-      }
-    }
-  }
+        as: '*.css',
+      },
+    },
+  },
 };
 
 export default withNextIntl(nextConfig);
