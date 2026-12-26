@@ -2440,6 +2440,10 @@ a {
   display: none;
 }
 
+.mobile-menu {
+  display: none;
+}
+
 @media (max-width: 1050px) {
   .header-inner {
     gap: 15px;
@@ -3088,56 +3092,61 @@ a {
     display: none;
   }
 
+  .mobile-menu {
+    position: relative;
+    display: block;
+  }
+
   .mobile-menu-toggle {
     display: grid;
     position: relative;
-    z-index: 60;
+    z-index: 70;
     width: 44px;
     min-width: 44px;
     height: 44px;
     place-items: center;
-
     padding: 0;
     color: var(--navy);
     background: #f1f5f9;
-
     border: 1px solid #e5eaf0;
     border-radius: 8px;
-
+    list-style: none;
+    cursor: pointer;
     -webkit-appearance: none;
     appearance: none;
     -webkit-tap-highlight-color: transparent;
-    touch-action: manipulation;
-
-    cursor: pointer;
-    pointer-events: auto;
   }
 
-  .mobile-navigation {
+  .mobile-menu-toggle::-webkit-details-marker {
+    display: none;
+  }
+
+  .mobile-menu .close-icon,
+  .mobile-menu[open] .menu-icon {
+    display: none;
+  }
+
+  .mobile-menu[open] .close-icon {
     display: block;
-    max-height: 0;
-    overflow: hidden;
-    background: #fff;
-    border-top: 0 solid var(--border);
-    opacity: 0;
-    transition:
-      max-height .3s ease,
-      opacity .25s ease,
-      border-width .25s ease;
-  }
-
-  .mobile-navigation.is-open {
-    max-height: 430px;
-    border-top-width: 1px;
-    opacity: 1;
   }
 
   .mobile-navigation-inner {
-    display: flex;
+    display: none;
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    z-index: 80;
     flex-direction: column;
     gap: 0;
-    padding-top: 10px;
-    padding-bottom: 20px;
+    width: min(290px, calc(100vw - 34px));
+    padding: 10px 16px 20px;
+    background: #fff;
+    border: 1px solid var(--border);
+    box-shadow: 0 15px 35px rgba(7, 30, 56, 0.15);
+  }
+
+  .mobile-menu[open] .mobile-navigation-inner {
+    display: flex;
   }
 
   .mobile-navigation-inner > a:not(.button) {
@@ -3146,10 +3155,6 @@ a {
     border-bottom: 1px solid #edf1f5;
     font-size: 14px;
     font-weight: 600;
-  }
-
-  .mobile-navigation-inner > a.active:not(.button) {
-    color: var(--red);
   }
 
   .mobile-quote {
