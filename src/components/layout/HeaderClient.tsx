@@ -85,7 +85,7 @@ export default function HeaderClient({locale, labels}: Props) {
           <button
             type="button"
             className="mobile-menu-toggle"
-            onClick={() => setMenuOpen(!menuOpen)}
+            onClick={() => setMenuOpen((open) => !open)}
             aria-label={
               locale === 'fr'
                 ? menuOpen

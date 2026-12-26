@@ -3090,14 +3090,27 @@ a {
 
   .mobile-menu-toggle {
     display: grid;
-    width: 42px;
-    height: 42px;
+    position: relative;
+    z-index: 60;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
     place-items: center;
+
+    padding: 0;
     color: var(--navy);
     background: #f1f5f9;
+
     border: 1px solid #e5eaf0;
     border-radius: 8px;
+
+    -webkit-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+
     cursor: pointer;
+    pointer-events: auto;
   }
 
   .mobile-navigation {
@@ -3171,4 +3184,106 @@ a {
 :focus-visible {
   outline: 3px solid #15588a;
   outline-offset: 3px;
+}
+
+/* =========================================
+   SCORPIO — COMPACT FOOTER REFINEMENT
+========================================= */
+
+.site-footer {
+  padding-top: 48px;
+}
+
+.footer-grid {
+  gap: 28px;
+  padding-bottom: 36px;
+}
+
+.footer-brand-lockup {
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.footer-brand p {
+  margin-bottom: 14px;
+  line-height: 1.65;
+}
+
+/* Reset old link margins */
+.site-footer .footer-grid > div:not(:first-child) a {
+  margin: 0;
+}
+
+.footer-column h3 {
+  margin: 4px 0 13px;
+}
+
+.footer-column nav {
+  gap: 9px;
+}
+
+.footer-column nav a,
+.footer-contact > a {
+  line-height: 1.45;
+}
+
+.footer-contact {
+  gap: 7px;
+}
+
+.footer-contact h3 {
+  margin: 4px 0 8px;
+}
+
+.footer-contact .footer-locations-title {
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.footer-contact ul {
+  gap: 6px;
+}
+
+.footer-bottom {
+  min-height: 55px;
+}
+
+/* Tablet */
+@media (max-width: 1050px) {
+  .footer-grid {
+    gap: 26px;
+    padding-bottom: 32px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+  .site-footer {
+    padding-top: 40px;
+  }
+
+  .footer-grid {
+    gap: 27px 20px;
+    padding-bottom: 30px;
+  }
+
+  .footer-column h3 {
+    margin-bottom: 11px;
+  }
+
+  .footer-bottom {
+    gap: 7px;
+    padding-block: 16px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 420px) {
+  .footer-grid {
+    gap: 23px;
+  }
+
+  .footer-brand p {
+    max-width: 100%;
+  }
 }
