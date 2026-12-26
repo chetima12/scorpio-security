@@ -1,7 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import {getTranslations} from 'next-intl/server';
-import {Menu, X, ArrowRight} from 'lucide-react';
+import {ArrowRight} from 'lucide-react';
+import MobileMenu from './MobileMenu';
 
 type Props = {
   locale: 'fr' | 'en';
@@ -58,31 +59,11 @@ export default async function HeaderClient({locale}: Props) {
             <ArrowRight size={15} />
           </Link>
 
-          <details className="mobile-menu">
-            <summary className="mobile-menu-toggle">
-              <Menu className="menu-icon" size={24} aria-hidden="true" />
-              <X className="close-icon" size={24} aria-hidden="true" />
-              <span className="sr-only">
-                {locale === 'fr' ? 'Menu de navigation' : 'Navigation menu'}
-              </span>
-            </summary>
-
-            <nav className="mobile-navigation-inner" aria-label="Mobile navigation">
-              {links.map((link) => (
-                <Link key={link.href} href={link.href}>
-                  {link.label}
-                </Link>
-              ))}
-
-              <Link
-                href={`/${locale}/contact`}
-                className="button button-primary mobile-quote"
-              >
-                {t('quote')}
-                <ArrowRight size={17} />
-              </Link>
-            </nav>
-          </details>
+          <MobileMenu
+            links={links}
+            quoteLabel={t('quote')}
+            locale={locale}
+          />
         </div>
       </div>
     </header>
