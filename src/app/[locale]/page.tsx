@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import type {Metadata} from 'next';
 import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
@@ -56,10 +57,10 @@ export default async function HomePage({params}: Props) {
   const commitments = await getTranslations('Commitments');
   const cta = await getTranslations('CTA');
   const serviceItems = [
-    {icon: ShieldCheck, title: services('physical'), description: services('physicalDescription'), number: '01'},
-    {icon: Flame, title: services('prevention'), description: services('preventionDescription'), number: '02'},
-    {icon: Users, title: services('events'), description: services('eventsDescription'), number: '03'},
-    {icon: Camera, title: services('electronic'), description: services('electronicDescription'), number: '04'}
+    {icon: ShieldCheck, title: services('physical'), description: services('physicalDescription'), number: '01', image: '/images/services/01-surveillance-scorpio.jpg'},
+    {icon: Flame, title: services('prevention'), description: services('preventionDescription'), number: '02', image: '/images/services/02-prevention-incendie-scorpio.jpg'},
+    {icon: Users, title: services('events'), description: services('eventsDescription'), number: '03', image: '/images/services/03-protection-evenementielle-scorpio.jpg'},
+    {icon: Camera, title: services('electronic'), description: services('electronicDescription'), number: '04', image: '/images/services/04-surveillance-electronique-scorpio.jpg'}
   ];
 
   const values = [
@@ -148,8 +149,16 @@ export default async function HomePage({params}: Props) {
           </div>
 
           <div className="services-grid">
-            {serviceItems.map(({icon: Icon, title, description, number}) => (
+            {serviceItems.map(({icon: Icon, title, description, number, image}) => (
               <article className="service-card" key={number}>
+                <Image
+                  src={image}
+                  alt={title}
+                  width={764}
+                  height={508}
+                  className="service-card-image"
+                  sizes="(max-width: 768px) 100vw, 25vw"
+                />
                 <div className="service-card-top">
                   <span>{number}</span>
                   <Icon size={30} strokeWidth={1.5} />
