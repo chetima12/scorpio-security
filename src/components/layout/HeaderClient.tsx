@@ -86,7 +86,15 @@ export default function HeaderClient({locale, labels}: Props) {
             type="button"
             className="mobile-menu-toggle"
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-label={
+              locale === 'fr'
+                ? menuOpen
+                  ? 'Fermer le menu de navigation'
+                  : 'Ouvrir le menu de navigation'
+                : menuOpen
+                  ? 'Close navigation menu'
+                  : 'Open navigation menu'
+            }
             aria-expanded={menuOpen}
             aria-controls="mobile-navigation"
           >

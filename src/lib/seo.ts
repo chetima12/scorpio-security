@@ -53,7 +53,7 @@ export function createPageMetadata({
     }
   }
 
-  const image = '/og/scorpio-security-og.png';
+  const image = '/og/scorpio-security-og.jpg';
   const paths = pagePaths[page];
 
   const languages = metadataBase
@@ -91,7 +91,10 @@ export function createPageMetadata({
               url: image,
               width: 1200,
               height: 630,
-              alt: 'SCORPIO SARL - Sécurité, surveillance et protection au Cameroun'
+              alt:
+                locale === 'fr'
+                  ? 'SCORPIO SARL - Sécurité, surveillance et protection au Cameroun'
+                  : 'SCORPIO SARL - Security, surveillance and protection in Cameroon'
             }]
           }
         : {})

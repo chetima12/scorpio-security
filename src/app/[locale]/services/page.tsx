@@ -96,8 +96,11 @@ export default async function ServicesPage({params}: Props) {
       <section className="services-overview section-padding">
         <div className="container">
           <div className="section-heading services-heading">
-            <span className="eyebrow">{t('overviewEyebrow')}</span>
-            <h2>{t('overviewTitle')}</h2>
+            <div className="services-heading-title">
+              <span className="eyebrow">{t('overviewEyebrow')}</span>
+              <h2>{t('overviewTitle')}</h2>
+            </div>
+
             <p>{t('overviewDescription')}</p>
           </div>
 

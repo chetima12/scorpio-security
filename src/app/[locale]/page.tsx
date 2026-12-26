@@ -55,6 +55,7 @@ export default async function HomePage({params}: Props) {
   const trust = await getTranslations('Trust');
   const services = await getTranslations('Services');
   const commitments = await getTranslations('Commitments');
+  const coverage = await getTranslations('Coverage');
   const cta = await getTranslations('CTA');
   const serviceItems = [
     {icon: ShieldCheck, title: services('physical'), description: services('physicalDescription'), number: '01', image: '/images/services/01-surveillance-scorpio.jpg'},
@@ -106,7 +107,18 @@ export default async function HomePage({params}: Props) {
 
           <div className="hero-visual">
             <div className="hero-visual-frame">
-              <div className="visual-crosshair">S</div>
+              <Image
+                src="/images/services/01-surveillance-scorpio.jpg"
+                alt={
+                  locale === 'fr'
+                    ? 'Agent de sécurité SCORPIO SARL en uniforme'
+                    : 'SCORPIO SARL security officer in uniform'
+                }
+                fill
+                priority
+                sizes="(max-width: 760px) 100vw, 50vw"
+                className="hero-image"
+              />
               <div className="visual-caption">
                 <span>SCORPIO SARL</span>
                 <small>SECURITY & PROTECTION</small>
@@ -192,6 +204,43 @@ export default async function HomePage({params}: Props) {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="coverage-section section-padding">
+        <div className="container">
+          <div className="coverage-heading">
+            <div className="eyebrow">
+              <span />
+              {coverage('eyebrow')}
+            </div>
+            <h2>{coverage('title')}</h2>
+            <p>{coverage('description')}</p>
+          </div>
+
+          <div className="coverage-grid">
+            <article className="coverage-card">
+              <span className="coverage-number">01</span>
+              <h3>Douala</h3>
+              <p>{coverage('douala')}</p>
+            </article>
+
+            <article className="coverage-card">
+              <span className="coverage-number">02</span>
+              <h3>Kribi</h3>
+              <p>{coverage('kribi')}</p>
+            </article>
+
+            <article className="coverage-card">
+              <span className="coverage-number">03</span>
+              <h3>Yaoundé</h3>
+              <p>{coverage('yaounde')}</p>
+            </article>
+          </div>
+
+          <p className="coverage-availability">
+            {coverage('availability')}
+          </p>
         </div>
       </section>
 

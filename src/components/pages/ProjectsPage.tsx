@@ -77,8 +77,11 @@ export default function ProjectsPage({locale, messages: t}: Props) {
       <section className="projects-overview section-padding">
         <div className="container">
           <div className="section-heading projects-heading">
-            <span className="eyebrow">{t.overviewEyebrow}</span>
-            <h2>{t.overviewTitle}</h2>
+            <div className="projects-heading-title">
+              <span className="eyebrow">{t.overviewEyebrow}</span>
+              <h2>{t.overviewTitle}</h2>
+            </div>
+
             <p>{t.overviewDescription}</p>
           </div>
 

@@ -46,6 +46,15 @@
     "discretion": "Discretion",
     "reliability": "Reliability"
   },
+  "Coverage": {
+    "eyebrow": "OUR PRESENCE IN CAMEROON",
+    "title": "Our areas of operation",
+    "description": "SCORPIO SARL supports its clients in several strategic areas of Cameroon.",
+    "douala": "Industrial Zone",
+    "kribi": "Mpangou",
+    "yaounde": "Olombé",
+    "availability": "Local presence to support your security needs."
+  },
   "CTA": {
     "title": "Let's talk about your security.",
     "description": "Every environment has specific security challenges. Tell us about your needs and let's build the right solution.",
