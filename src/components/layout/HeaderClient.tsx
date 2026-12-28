@@ -15,6 +15,8 @@ export default async function HeaderClient({locale}: Props) {
     {href: `/${locale}`, label: t('home')},
     {href: `/${locale}/${locale === 'fr' ? 'a-propos' : 'about'}`, label: t('about')},
     {href: `/${locale}/services`, label: t('services')},
+    {href: `/${locale}/${locale === 'fr' ? 'offres' : 'offers'}`, label: t('offers')},
+    {href: `/${locale}/${locale === 'fr' ? 'espace-publicitaire' : 'advertising-space'}`, label: t('advertising')},
     {href: `/${locale}/${locale === 'fr' ? 'realisations' : 'projects'}`, label: t('projects')},
     {href: `/${locale}/contact`, label: t('contact')}
   ];

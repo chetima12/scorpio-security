@@ -7,6 +7,8 @@
     "home": "Accueil",
     "about": "À propos",
     "services": "Nos services",
+    "offers": "Offres & Tarifs",
+    "advertising": "Espace publicitaire",
     "projects": "Réalisations",
     "contact": "Contact",
     "quote": "Demander un devis"
@@ -259,5 +261,191 @@
     "ctaDescription": "Contactez notre équipe pour présenter votre environnement et échanger sur les prestations envisageables.",
     "ctaButton": "Nous contacter",
     "home": "Accueil"
+  },
+  "OffersPage": {
+    "metaTitle": "Offres et tarifs | SCORPIO SARL",
+    "metaDescription": "Consultez les tarifs indicatifs des prestations de sécurité, de surveillance et de protection de SCORPIO SARL au Cameroun.",
+    "eyebrow": "NOS OFFRES ET TARIFS",
+    "title": "Des solutions de sécurité adaptées à votre budget.",
+    "intro": "Découvrez nos tarifs indicatifs pour les prestations de sécurité et de sûreté. Chaque intervention fait l'objet d'une évaluation adaptée à vos besoins.",
+    "home": "Accueil",
+    "breadcrumb": "Offres & Tarifs",
+    "noticeTitle": "Des tarifs indicatifs, un devis adapté à vos besoins",
+    "noticeDescription": "Les montants présentés sont indicatifs et peuvent évoluer selon le site, les horaires, les effectifs et les conditions de la prestation. Un devis détaillé sera établi après étude de votre demande.",
+    "overviewEyebrow": "NOS PRESTATIONS",
+    "overviewTitle": "Consultez nos tarifs indicatifs",
+    "overviewDescription": "Nos offres couvrent la sécurité humaine, la protection rapprochée, l'escorte événementielle et les solutions de sécurité électronique.",
+    "monthly": "Tarif mensuel",
+    "perMission": "Tarif par mission",
+    "onQuote": "Sur devis",
+    "dayShift": "Vacation de jour · 07h–19h",
+    "nightShift": "Vacation de nuit · 19h–07h",
+    "featuresTitle": "Prestations incluses",
+    "offers": [
+      {
+        "icon": "security",
+        "title": "Agent de sécurité simple",
+        "description": "Surveillance des sites, filtrage des accès et protection des biens et des personnes.",
+        "unit": "Tarif mensuel par agent",
+        "prices": [
+          {"label": "Jour · 07h–19h", "amount": "125 000 FCFA"},
+          {"label": "Nuit · 19h–07h", "amount": "135 000 FCFA"}
+        ],
+        "features": [
+          "Surveillance et rondes de sécurité",
+          "Contrôle et filtrage des accès",
+          "Tenue des registres et rapports"
+        ]
+      },
+      {
+        "icon": "intervention",
+        "title": "Agent de sécurité d'intervention",
+        "description": "Renforcement de la sécurité avec prévention des risques et assistance en cas d'incident.",
+        "unit": "Tarif mensuel par agent",
+        "prices": [
+          {"label": "Jour · 07h–19h", "amount": "185 000 FCFA"},
+          {"label": "Nuit · 19h–07h", "amount": "200 000 FCFA"}
+        ],
+        "features": [
+          "Surveillance et prévention des risques",
+          "Contrôle des accès et signalement des incidents",
+          "Assistance incendie et premiers secours"
+        ]
+      },
+      {
+        "icon": "protection",
+        "title": "Garde rapprochée",
+        "description": "Protection rapprochée des personnes selon le niveau de sécurité et le dispositif demandé.",
+        "unit": "Tarif mensuel",
+        "prices": [
+          {"label": "Jour · 07h–19h", "amount": "500 000 FCFA"},
+          {"label": "Nuit · 19h–07h", "amount": "700 000 FCFA"}
+        ],
+        "features": [
+          "Protection rapprochée",
+          "Dispositif adapté à la mission",
+          "Évaluation préalable des besoins"
+        ]
+      },
+      {
+        "icon": "events",
+        "title": "Escorte événementielle",
+        "description": "Accompagnement sécuritaire pour événements et déplacements nécessitant un dispositif dédié.",
+        "unit": "Tarif indicatif par mission",
+        "prices": [
+          {"label": "Jour · 07h–19h", "amount": "35 000 FCFA"},
+          {"label": "Nuit · 19h–07h", "amount": "50 000 FCFA"}
+        ],
+        "features": [
+          "Accompagnement sécuritaire",
+          "Prévention des risques",
+          "Coordination du dispositif"
+        ]
+      },
+      {
+        "icon": "cctv",
+        "title": "Opérateur de vidéosurveillance",
+        "description": "Surveillance des installations vidéo depuis un poste de contrôle.",
+        "unit": "Tarif mensuel par agent et par vacation",
+        "prices": [
+          {"label": "Toutes vacations", "amount": "250 000 FCFA"}
+        ],
+        "features": [
+          "Suivi des flux vidéo",
+          "Tenue des journaux de surveillance",
+          "Signalement et archivage des événements"
+        ]
+      },
+      {
+        "icon": "supervision",
+        "title": "Superviseur / Chef de site",
+        "description": "Coordination des équipes et supervision des opérations de sécurité sur site.",
+        "unit": "Tarif mensuel",
+        "prices": [
+          {"label": "Jour · 07h–19h", "amount": "275 000 FCFA"},
+          {"label": "Nuit · 19h–07h", "amount": "300 000 FCFA"}
+        ],
+        "features": [
+          "Coordination des agents",
+          "Contrôle de la qualité des prestations",
+          "Suivi des rapports et incidents"
+        ]
+      },
+      {
+        "icon": "fire",
+        "title": "Prévention et sécurité incendie",
+        "description": "Installation, vérification et maintenance des équipements de prévention incendie.",
+        "unit": "Tarif indicatif par pack",
+        "prices": [
+          {"label": "Petite surface", "amount": "2 500 000 FCFA"},
+          {"label": "Surface moyenne", "amount": "Sur devis"},
+          {"label": "Grande surface", "amount": "Sur devis"}
+        ],
+        "features": [
+          "Installation et maintenance des équipements",
+          "Vérification des extincteurs et systèmes de détection",
+          "Formation à l'évacuation et à la prévention"
+        ]
+      },
+      {
+        "icon": "alarm",
+        "title": "Systèmes d'alarme",
+        "description": "Installation et maintenance de systèmes de détection d'intrusion et d'alarme.",
+        "unit": "Tarif indicatif par pack",
+        "prices": [
+          {"label": "Petite surface", "amount": "500 000 à 800 000 FCFA"},
+          {"label": "Surface moyenne", "amount": "1 000 000 à 2 500 000 FCFA"},
+          {"label": "Grande surface", "amount": "À partir de 2 500 000 FCFA"}
+        ],
+        "features": [
+          "Installation des équipements",
+          "Connexion à un centre de surveillance 24h/24",
+          "Vérification et maintenance périodiques"
+        ]
+      }
+    ],
+    "conditionsEyebrow": "INFORMATIONS IMPORTANTES",
+    "conditionsTitle": "Conditions de nos offres",
+    "conditions": [
+      "Les tarifs du personnel de sécurité sont exprimés par mois, sauf l'escorte événementielle, facturée par mission.",
+      "Les montants des équipements incendie et des systèmes d'alarme correspondent à des packs indicatifs.",
+      "Les horaires, les effectifs et les caractéristiques du site sont à confirmer lors de l'établissement du devis.",
+      "Toute prestation est soumise à une étude préalable et à une confirmation commerciale."
+    ],
+    "ctaEyebrow": "VOTRE PROJET",
+    "ctaTitle": "Besoin d'une offre adaptée à votre site ?",
+    "ctaDescription": "Contactez notre équipe pour étudier vos besoins et obtenir une proposition commerciale personnalisée.",
+    "ctaButton": "Demander un devis"
+  },
+  "AdvertisingPage": {
+    "metaTitle": "Espace publicitaire | SCORPIO SARL",
+    "metaDescription": "Découvrez les supports de communication et les visuels de SCORPIO SARL, spécialiste de la sécurité et de la protection au Cameroun.",
+    "eyebrow": "ESPACE PUBLICITAIRE",
+    "title": "L’engagement SCORPIO SARL en images.",
+    "intro": "Découvrez notre univers, nos équipes et nos solutions dédiées à la sécurité et à la protection.",
+    "home": "Accueil",
+    "breadcrumb": "Espace publicitaire",
+    "galleryTitle": "Nos supports de communication",
+    "galleryDescription": "Une présentation visuelle de notre engagement, de nos équipes et de nos prestations.",
+    "images": [
+      {
+        "title": "Sécurité intégrée",
+        "description": "Des solutions coordonnées pour renforcer la sécurité des sites et des personnes.",
+        "alt": "Visuel SCORPIO SARL sur la sécurité intégrée"
+      },
+      {
+        "title": "Nos agents de sécurité",
+        "description": "Des agents mobilisés pour la surveillance et la protection des personnes et des biens.",
+        "alt": "Agent de sécurité en tenue professionnelle"
+      },
+      {
+        "title": "Présentation de SCORPIO SARL",
+        "description": "Découvrez notre entreprise, nos domaines d’intervention et nos coordonnées.",
+        "alt": "Affiche de présentation de SCORPIO SARL"
+      }
+    ],
+    "ctaTitle": "Un besoin en sécurité ou en protection ?",
+    "ctaDescription": "Notre équipe est disponible pour étudier votre besoin et vous proposer une solution adaptée.",
+    "ctaButton": "Nous contacter"
   }
 }

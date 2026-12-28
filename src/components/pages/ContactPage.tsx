@@ -25,7 +25,7 @@ const locations = [
   {city: 'Yaoundé', area: 'Olombé'}
 ];
 
-const phoneNumbers = ['+237 682 509 030', '+237 690 408 319'];
+const phoneNumbers = ['+237 682 509 030', '+237 694 50 10 75'];
 const emailAddresses = ['scorpiosarl44@gmail.com', 'charlybipounddamb@yahoo.fr'];
 
 export default function ContactPage({locale, messages: t}: Props) {
@@ -72,7 +72,7 @@ export default function ContactPage({locale, messages: t}: Props) {
       message.trim()
     ].join('\n');
 
-    const whatsappUrl = `https://wa.me/237690408319?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappUrl = `https://wa.me/237694501075?text=${encodeURIComponent(whatsappMessage)}`;
 
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
   }

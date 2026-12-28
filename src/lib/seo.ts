@@ -1,6 +1,6 @@
 import type {Metadata} from 'next';
 
-type PageKey = 'home' | 'about' | 'services' | 'contact' | 'projects';
+type PageKey = 'home' | 'about' | 'services' | 'contact' | 'projects' | 'offers' | 'advertising';
 
 type SeoOptions = {
   locale: 'fr' | 'en';
@@ -29,6 +29,14 @@ const pagePaths: Record<PageKey, {fr: string; en: string}> = {
   projects: {
     fr: '/fr/realisations',
     en: '/en/projects'
+  },
+  offers: {
+    fr: '/fr/offres',
+    en: '/en/offers'
+  },
+  advertising: {
+    fr: '/fr/espace-publicitaire',
+    en: '/en/advertising-space'
   }
 };
 

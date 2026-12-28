@@ -11,7 +11,7 @@ export default function WhatsAppButton({locale}: Props) {
       ? 'Bonjour SCORPIO SARL, je souhaite obtenir des renseignements sur vos services de sécurité et de protection.'
       : 'Hello SCORPIO SARL, I would like to get information about your security and protection services.';
 
-  const whatsappUrl = `https://wa.me/237690408319?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/237694501075?text=${encodeURIComponent(message)}`;
 
   return (
     <a
