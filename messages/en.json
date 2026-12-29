@@ -281,6 +281,7 @@
     "dayShift": "Day shift · 07:00–19:00",
     "nightShift": "Night shift · 19:00–07:00",
     "featuresTitle": "Included services",
+    "priceNegotiation": "Our prices are slightly negotiable depending on the type of service and the client's needs.",
     "offers": [
       {
         "icon": "security",
@@ -442,6 +443,11 @@
         "title": "Introducing SCORPIO SARL",
         "description": "Discover our company, our areas of expertise and our contact details.",
         "alt": "SCORPIO SARL company presentation poster"
+      },
+      {
+        "title": "SCORPIO Security Officer",
+        "description": "Professional officers in uniform, committed to providing surveillance and protecting people and property.",
+        "alt": "SCORPIO security officer wearing a yellow uniform"
       }
     ],
     "ctaTitle": "Looking for security or protection services?",

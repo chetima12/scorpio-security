@@ -1420,10 +1420,6 @@ a {
   gap: 40px;
 }
 
-.about-cta-inner > div {
-  max-width: 680px;
-}
-
 .about-cta .eyebrow {
   color: #e45b65;
 }
@@ -2766,6 +2762,13 @@ a {
    SCORPIO - SERVICE PHOTOGRAPHY
 ========================================= */
 
+.service-card-image-portrait {
+  height: 210px;
+  object-fit: contain;
+  object-position: center;
+  background: #f1f3f5;
+}
+
 .service-card-image {
   display: block;
   width: 100%;
@@ -2774,6 +2777,14 @@ a {
   border-radius: 5px;
   object-fit: cover;
   object-position: center;
+}
+
+.service-detail-image-portrait {
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  object-position: center;
+  background: #f1f3f5;
 }
 
 .service-detail-image {
@@ -2815,8 +2826,8 @@ a {
 }
 
 .hero-image {
-  object-fit: cover;
-  object-position: center 35%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .visual-caption {
@@ -3157,6 +3168,10 @@ a {
     font-weight: 600;
   }
 
+  .mobile-navigation-inner > a.active:not(.button) {
+    color: var(--red);
+  }
+
   .mobile-quote {
     margin-top: 16px;
   }
@@ -3475,6 +3490,18 @@ a {
   gap: 24px;
 }
 
+.offers-negotiation {
+  margin: 22px 0 0;
+  padding: 13px 18px;
+  border: 1px solid #e3eaf1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #526579;
+  font-size: .88rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
 .offer-card {
   display: flex;
   flex-direction: column;
@@ -3687,6 +3714,7 @@ a {
 
 .offers-cta p {
   max-width: 650px;
+  margin: 0;
   color: rgba(255,255,255,.78);
   line-height: 1.75;
 }

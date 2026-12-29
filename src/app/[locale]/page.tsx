@@ -168,7 +168,7 @@ export default async function HomePage({params}: Props) {
                   alt={title}
                   width={764}
                   height={508}
-                  className="service-card-image"
+                  className={`service-card-image ${image === "/images/services/01-surveillance-scorpio.jpg" ? "service-card-image-portrait" : ""}`}
                   sizes="(max-width: 768px) 100vw, 25vw"
                 />
                 <div className="service-card-top">

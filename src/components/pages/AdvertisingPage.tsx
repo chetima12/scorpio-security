@@ -28,7 +28,8 @@ type Props = {
 const imagePaths = [
   '/images/advertising/securite-integree.jpg',
   '/images/advertising/agent-securite.jpg',
-  '/images/advertising/presentation-scorpio.jpg'
+  '/images/advertising/presentation-scorpio.jpg',
+  '/images/advertising/agent-surveillance-scorpio-publicitaire.webp'
 ];
 
 export default function AdvertisingPage({locale, messages: t}: Props) {

@@ -281,6 +281,7 @@
     "dayShift": "Vacation de jour · 07h–19h",
     "nightShift": "Vacation de nuit · 19h–07h",
     "featuresTitle": "Prestations incluses",
+    "priceNegotiation": "Nos tarifs sont légèrement négociables selon la nature de la prestation et les besoins du client.",
     "offers": [
       {
         "icon": "security",
@@ -442,6 +443,11 @@
         "title": "Présentation de SCORPIO SARL",
         "description": "Découvrez notre entreprise, nos domaines d’intervention et nos coordonnées.",
         "alt": "Affiche de présentation de SCORPIO SARL"
+      },
+      {
+        "title": "Agent de surveillance SCORPIO",
+        "description": "Des agents professionnels en uniforme, engagés pour assurer la surveillance et la protection des personnes et des biens.",
+        "alt": "Agent de surveillance SCORPIO en uniforme jaune"
       }
     ],
     "ctaTitle": "Un besoin en sécurité ou en protection ?",

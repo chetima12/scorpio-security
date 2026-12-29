@@ -1,4 +1,3 @@
-
 import Link from 'next/link';
 import {
   ArrowRight,
@@ -46,6 +45,7 @@ export type OffersMessages = {
   dayShift: string;
   nightShift: string;
   featuresTitle: string;
+  priceNegotiation: string;
   offers: Offer[];
   conditionsEyebrow: string;
   conditionsTitle: string;
@@ -161,6 +161,10 @@ export default function OffersPage({locale, messages: t}: Props) {
               );
             })}
           </div>
+
+          <p className="offers-negotiation">
+            {t.priceNegotiation}
+          </p>
         </div>
       </section>
 

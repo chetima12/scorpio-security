@@ -115,7 +115,7 @@ export default async function ServicesPage({params}: Props) {
                     alt={t(`${service.key}.title`)}
                     width={764}
                     height={508}
-                    className="service-detail-image"
+                    className={`service-detail-image ${service.key === "physical" ? "service-detail-image-portrait" : ""}`}
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                   <div className="service-detail-top">
