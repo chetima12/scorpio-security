@@ -4578,3 +4578,165 @@ main [class*="-card"]:hover img {
     transform: none;
   }
 }
+
+/* =========================================
+   SCORPIO - MOBILE HERO REFINEMENT
+========================================= */
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 0;
+    min-height: max(590px, calc(100svh - 75px));
+  }
+
+  .hero-background-image {
+    object-position: 62% center;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(4, 19, 37, 0.91) 0%,
+        rgba(4, 19, 37, 0.76) 58%,
+        rgba(4, 19, 37, 0.48) 100%
+      ),
+      linear-gradient(
+        0deg,
+        rgba(4, 19, 37, 0.68),
+        rgba(4, 19, 37, 0.08) 65%
+      );
+  }
+
+  .hero-content {
+    min-height: inherit;
+    padding-top: 65px;
+    padding-bottom: 105px;
+    align-items: center;
+  }
+
+  .hero-copy {
+    max-width: 540px;
+  }
+
+  .hero-copy .eyebrow {
+    gap: 9px;
+    font-size: 9px;
+    letter-spacing: 1.7px;
+  }
+
+  .hero h1 {
+    max-width: 520px;
+    margin: 22px 0 17px;
+    font-size: clamp(36px, 9vw, 49px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    max-width: 440px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+    max-width: 340px;
+    margin-top: 25px;
+  }
+
+  .hero-buttons .button {
+    justify-content: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+
+  .hero-availability {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 21px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .hero-availability svg {
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .hero-bottom-line {
+    gap: 8px;
+    padding: 13px 17px;
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .hero-copy > * {
+    animation-duration: 0.55s;
+  }
+
+  .hero-background-image {
+    animation-duration: 18s;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 35px;
+    letter-spacing: -1.2px;
+  }
+
+  .hero-content {
+    padding-top: 55px;
+    padding-bottom: 100px;
+  }
+
+  .hero-bottom-line {
+    font-size: 6px;
+    letter-spacing: 0.7px;
+  }
+}
+
+/* MOBILE HERO - RESTORE HORIZONTAL SPACING */
+
+@media (max-width: 760px) {
+  .hero-content {
+    width: calc(100% - 40px);
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .hero-copy {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hero h1,
+  .hero-description {
+    width: 100%;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero-buttons .button {
+    box-sizing: border-box;
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-content {
+    width: calc(100% - 36px);
+  }
+}
