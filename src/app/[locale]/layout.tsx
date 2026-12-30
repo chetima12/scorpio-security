@@ -8,6 +8,7 @@ import {routing} from '@/i18n/routing';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import WhatsAppButton from '@/components/common/WhatsAppButton';
+import ScrollAnimations from '@/components/common/ScrollAnimations';
 
 type Props = {
   children: React.ReactNode;
@@ -69,6 +70,7 @@ export default async function LocaleLayout({children, params}: Props) {
         {locale === 'fr' ? 'Aller au contenu principal' : 'Skip to main content'}
       </a>
       <Header locale={locale} />
+      <ScrollAnimations />
       <main id="main-content" tabIndex={-1}>
         {children}
       </main>

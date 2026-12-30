@@ -4114,3 +4114,467 @@ a {
     justify-content: center;
   }
 }
+
+/* =========================================
+   SCORPIO — OTHER ACTIVITIES SLIDER
+========================================= */
+
+.other-activities-section {
+  overflow: hidden;
+  background: var(--light);
+}
+
+.other-activities-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 45px;
+  margin-bottom: 42px;
+}
+
+.other-activities-heading h2 {
+  max-width: 650px;
+  margin: 17px 0 0;
+  color: var(--navy);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.other-activities-heading > p {
+  max-width: 430px;
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.other-activities-slider-wrapper {
+  position: relative;
+}
+
+.other-activities-slider {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 4px 2px 22px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.other-activities-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.activity-card {
+  flex: 0 0 calc((100% - 48px) / 3);
+  min-width: 0;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  scroll-snap-align: start;
+  box-shadow: 0 8px 25px rgba(7, 30, 56, 0.045);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(7, 30, 56, 0.11);
+}
+
+.activity-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #e5eaf0;
+}
+
+.activity-card-image {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.activity-card:hover .activity-card-image {
+  transform: scale(1.045);
+}
+
+.activity-card-content {
+  padding: 25px 26px 29px;
+  border-top: 3px solid var(--red);
+}
+
+.activity-card-brand {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.activity-card-content h3 {
+  margin: 0 0 12px;
+  color: var(--navy);
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.activity-card-content p {
+  min-height: 52px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.other-activities-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.other-activities-controls button {
+  display: grid;
+  width: 45px;
+  height: 45px;
+  place-items: center;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid #dce4ec;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.other-activities-controls button:hover {
+  color: var(--white);
+  background: var(--navy);
+  border-color: var(--navy);
+}
+
+.other-activities-controls button:focus-visible {
+  outline: 3px solid rgba(21, 88, 138, 0.35);
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .other-activities-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .activity-card {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+}
+
+@media (max-width: 600px) {
+  .other-activities-heading {
+    margin-bottom: 28px;
+  }
+
+  .other-activities-heading h2 {
+    font-size: clamp(1.9rem, 8vw, 2.4rem);
+  }
+
+  .activity-card {
+    flex-basis: 86%;
+  }
+
+  .activity-card-content {
+    padding: 21px 20px 24px;
+  }
+
+  .activity-card-content p {
+    min-height: auto;
+  }
+
+  .other-activities-controls {
+    margin-top: 5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .activity-card,
+  .activity-card-image,
+  .other-activities-controls button {
+    transition: none;
+  }
+
+  .other-activities-slider {
+    scroll-behavior: auto;
+  }
+}
+
+
+/* =========================================
+   SCORPIO - FULL BACKGROUND HERO
+========================================= */
+
+.hero {
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(620px, calc(100svh - 85px), 820px);
+  background: var(--navy);
+}
+
+.hero-background {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  overflow: hidden;
+}
+
+.hero-background-image {
+  object-fit: cover;
+  object-position: center 38%;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(4, 19, 37, 0.97) 0%,
+      rgba(4, 19, 37, 0.88) 38%,
+      rgba(4, 19, 37, 0.58) 68%,
+      rgba(4, 19, 37, 0.28) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(4, 19, 37, 0.55),
+      transparent 45%
+    );
+}
+
+.hero-pattern {
+  z-index: 0;
+  opacity: 0.07;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: inherit;
+  padding-block: 110px 125px;
+}
+
+.hero-copy {
+  width: min(100%, 720px);
+}
+
+.hero h1 {
+  max-width: 750px;
+  text-shadow: 0 3px 24px rgba(0, 0, 0, 0.2);
+}
+
+.hero-description {
+  max-width: 570px;
+  color: #d4e0eb;
+}
+
+.hero-buttons {
+  margin-top: 38px;
+}
+
+.hero-availability {
+  color: #e0eaf2;
+}
+
+.hero-bottom-line {
+  z-index: 2;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: 680px;
+    min-height: max(680px, calc(100svh - 75px));
+  }
+
+  .hero-background-image {
+    object-position: 58% center;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(4, 19, 37, 0.91),
+        rgba(4, 19, 37, 0.68)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(4, 19, 37, 0.72),
+        rgba(4, 19, 37, 0.12)
+      );
+  }
+
+  .hero-content {
+    display: flex;
+    min-height: inherit;
+    padding-block: 85px 115px;
+  }
+
+  .hero-copy {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 10vw, 60px);
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-bottom-line {
+    gap: 12px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-background-image {
+    animation: none;
+  }
+}
+
+
+/* =========================================
+   SCORPIO - GLOBAL ANIMATIONS
+========================================= */
+
+/* Apparition progressive au défilement */
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* Entrée élégante du contenu principal */
+
+@keyframes scorpio-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.hero-copy > * {
+  animation: scorpio-fade-up 0.8s both;
+}
+
+.hero-copy > *:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.hero-copy > *:nth-child(2) {
+  animation-delay: 0.22s;
+}
+
+.hero-copy > *:nth-child(3) {
+  animation-delay: 0.34s;
+}
+
+.hero-copy > *:nth-child(4) {
+  animation-delay: 0.46s;
+}
+
+.hero-copy > *:nth-child(5) {
+  animation-delay: 0.58s;
+}
+
+/* Mouvement photographique subtil du Hero */
+
+.hero-background-image {
+  animation: scorpio-hero-zoom 14s ease-out both;
+}
+
+@keyframes scorpio-hero-zoom {
+  from {
+    transform: scale(1.08);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Interactions des cartes et des images */
+
+main [class*="-card"] img,
+main [class*="-image"] img {
+  transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+main [class*="-card"]:hover img {
+  transform: scale(1.045);
+}
+
+/* Interactions fluides des boutons */
+
+.button,
+.header-cta,
+.whatsapp-float,
+.other-activities-controls button {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* Accessibilité : respect des préférences de mouvement */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .scroll-reveal {
+    opacity: 1;
+    transform: none;
+    will-change: auto;
+  }
+
+  .hero-background-image {
+    transform: none;
+  }
+}

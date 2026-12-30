@@ -4,6 +4,7 @@ import type {Metadata} from 'next';
 import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {createPageMetadata} from '@/lib/seo';
+import OtherActivitiesSlider from '@/components/home/OtherActivitiesSlider';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import {
@@ -54,6 +55,7 @@ export default async function HomePage({params}: Props) {
   const hero = await getTranslations('Hero');
   const trust = await getTranslations('Trust');
   const services = await getTranslations('Services');
+  const otherActivities = await getTranslations('OtherActivities');
   const commitments = await getTranslations('Commitments');
   const coverage = await getTranslations('Coverage');
   const cta = await getTranslations('CTA');
@@ -74,6 +76,20 @@ export default async function HomePage({params}: Props) {
   return (
     <>
       <section className="hero">
+        <div className="hero-background">
+          <Image
+            src="/images/services/01-surveillance-scorpio.jpg"
+            alt={
+              locale === 'fr'
+                ? 'Agent de sécurité SCORPIO SARL en uniforme'
+                : 'SCORPIO SARL security officer in uniform'
+            }
+            fill
+            priority
+            sizes="100vw"
+            className="hero-background-image"
+          />
+        </div>
         <div className="hero-pattern" />
         <div className="container hero-content">
           <div className="hero-copy">
@@ -105,33 +121,6 @@ export default async function HomePage({params}: Props) {
             </div>
           </div>
 
-          <div className="hero-visual">
-            <div className="hero-visual-frame">
-              <Image
-                src="/images/services/01-surveillance-scorpio.jpg"
-                alt={
-                  locale === 'fr'
-                    ? 'Agent de sécurité SCORPIO SARL en uniforme'
-                    : 'SCORPIO SARL security officer in uniform'
-                }
-                fill
-                priority
-                sizes="(max-width: 760px) 100vw, 50vw"
-                className="hero-image"
-              />
-              <div className="visual-caption">
-                <span>SCORPIO SARL</span>
-                <small>SECURITY & PROTECTION</small>
-              </div>
-            </div>
-            <div className="hero-floating-card">
-              <ShieldCheck size={27} />
-              <div>
-                <strong>PROTECTION</strong>
-                <span>Professional security</span>
-              </div>
-            </div>
-          </div>
         </div>
 
         <div className="hero-bottom-line">
@@ -185,6 +174,34 @@ export default async function HomePage({params}: Props) {
           </div>
         </div>
       </section>
+
+      <OtherActivitiesSlider
+        eyebrow={otherActivities('eyebrow')}
+        title={otherActivities('title')}
+        description={otherActivities('description')}
+        previousLabel={otherActivities('previous')}
+        nextLabel={otherActivities('next')}
+        activities={[
+          {
+            name: otherActivities('btpTitle'),
+            description: otherActivities('btpDescription'),
+            image: '/images/activities/scorpio-btp.jpg',
+            alt: otherActivities('btpTitle')
+          },
+          {
+            name: otherActivities('sellTitle'),
+            description: otherActivities('sellDescription'),
+            image: '/images/activities/scorpio-sell.jpg',
+            alt: otherActivities('sellTitle')
+          },
+          {
+            name: otherActivities('formerTitle'),
+            description: otherActivities('formerDescription'),
+            image: '/images/activities/scorpio-former.jpg',
+            alt: otherActivities('formerTitle')
+          }
+        ]}
+      />
 
       <section className="commitments-section section-padding">
         <div className="container">

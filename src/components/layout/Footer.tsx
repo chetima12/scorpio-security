@@ -15,6 +15,8 @@ export default async function Footer({locale}: Props) {
     {href: `/${locale}/${locale === 'fr' ? 'a-propos' : 'about'}`, label: nav('about')},
     {href: `/${locale}/services`, label: nav('services')},
     {href: `/${locale}/${locale === 'fr' ? 'realisations' : 'projects'}`, label: nav('projects')},
+    {href: `/${locale}/${locale === 'fr' ? 'offres' : 'offers'}`, label: locale === 'fr' ? 'Offres & Tarifs' : 'Offers & Pricing'},
+    {href: `/${locale}/${locale === 'fr' ? 'espace-publicitaire' : 'advertising-space'}`, label: locale === 'fr' ? 'Espace publicitaire' : 'Advertising Space'},
     {href: `/${locale}/contact`, label: nav('contact')}
   ];
 

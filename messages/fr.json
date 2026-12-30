@@ -40,6 +40,19 @@
     "electronicDescription": "Vidéosurveillance, télésurveillance et solutions de surveillance à distance.",
     "learnMore": "En savoir plus"
   },
+  "OtherActivities": {
+    "eyebrow": "AU-DELÀ DE LA SÉCURITÉ",
+    "title": "Nos autres activités",
+    "description": "En complément de son cœur de métier dans la sécurité, SCORPIO SARL intervient également dans d’autres domaines.",
+    "btpTitle": "SCORPIO BTP",
+    "btpDescription": "Bâtiment, travaux publics et conception de logiciels.",
+    "sellTitle": "SCORPIO SELL",
+    "sellDescription": "Commerce général et activités de négoce.",
+    "formerTitle": "SCORPIO FORMER",
+    "formerDescription": "Formation et développement des compétences.",
+    "previous": "Activité précédente",
+    "next": "Activité suivante"
+  },
   "Commitments": {
     "eyebrow": "NOS ENGAGEMENTS",
     "title": "La confiance se construit sur le terrain.",
@@ -289,8 +302,14 @@
         "description": "Surveillance des sites, filtrage des accès et protection des biens et des personnes.",
         "unit": "Tarif mensuel par agent",
         "prices": [
-          {"label": "Jour · 07h–19h", "amount": "125 000 FCFA"},
-          {"label": "Nuit · 19h–07h", "amount": "135 000 FCFA"}
+          {
+            "label": "Jour · 07h–19h",
+            "amount": "125 000 FCFA"
+          },
+          {
+            "label": "Nuit · 19h–07h",
+            "amount": "135 000 FCFA"
+          }
         ],
         "features": [
           "Surveillance et rondes de sécurité",
@@ -304,8 +323,14 @@
         "description": "Renforcement de la sécurité avec prévention des risques et assistance en cas d'incident.",
         "unit": "Tarif mensuel par agent",
         "prices": [
-          {"label": "Jour · 07h–19h", "amount": "185 000 FCFA"},
-          {"label": "Nuit · 19h–07h", "amount": "200 000 FCFA"}
+          {
+            "label": "Jour · 07h–19h",
+            "amount": "185 000 FCFA"
+          },
+          {
+            "label": "Nuit · 19h–07h",
+            "amount": "200 000 FCFA"
+          }
         ],
         "features": [
           "Surveillance et prévention des risques",
@@ -319,8 +344,14 @@
         "description": "Protection rapprochée des personnes selon le niveau de sécurité et le dispositif demandé.",
         "unit": "Tarif mensuel",
         "prices": [
-          {"label": "Jour · 07h–19h", "amount": "500 000 FCFA"},
-          {"label": "Nuit · 19h–07h", "amount": "700 000 FCFA"}
+          {
+            "label": "Jour · 07h–19h",
+            "amount": "500 000 FCFA"
+          },
+          {
+            "label": "Nuit · 19h–07h",
+            "amount": "700 000 FCFA"
+          }
         ],
         "features": [
           "Protection rapprochée",
@@ -334,8 +365,14 @@
         "description": "Accompagnement sécuritaire pour événements et déplacements nécessitant un dispositif dédié.",
         "unit": "Tarif indicatif par mission",
         "prices": [
-          {"label": "Jour · 07h–19h", "amount": "35 000 FCFA"},
-          {"label": "Nuit · 19h–07h", "amount": "50 000 FCFA"}
+          {
+            "label": "Jour · 07h–19h",
+            "amount": "35 000 FCFA"
+          },
+          {
+            "label": "Nuit · 19h–07h",
+            "amount": "50 000 FCFA"
+          }
         ],
         "features": [
           "Accompagnement sécuritaire",
@@ -349,7 +386,10 @@
         "description": "Surveillance des installations vidéo depuis un poste de contrôle.",
         "unit": "Tarif mensuel par agent et par vacation",
         "prices": [
-          {"label": "Toutes vacations", "amount": "250 000 FCFA"}
+          {
+            "label": "Toutes vacations",
+            "amount": "250 000 FCFA"
+          }
         ],
         "features": [
           "Suivi des flux vidéo",
@@ -363,8 +403,14 @@
         "description": "Coordination des équipes et supervision des opérations de sécurité sur site.",
         "unit": "Tarif mensuel",
         "prices": [
-          {"label": "Jour · 07h–19h", "amount": "275 000 FCFA"},
-          {"label": "Nuit · 19h–07h", "amount": "300 000 FCFA"}
+          {
+            "label": "Jour · 07h–19h",
+            "amount": "275 000 FCFA"
+          },
+          {
+            "label": "Nuit · 19h–07h",
+            "amount": "300 000 FCFA"
+          }
         ],
         "features": [
           "Coordination des agents",
@@ -378,9 +424,18 @@
         "description": "Installation, vérification et maintenance des équipements de prévention incendie.",
         "unit": "Tarif indicatif par pack",
         "prices": [
-          {"label": "Petite surface", "amount": "2 500 000 FCFA"},
-          {"label": "Surface moyenne", "amount": "Sur devis"},
-          {"label": "Grande surface", "amount": "Sur devis"}
+          {
+            "label": "Petite surface",
+            "amount": "2 500 000 FCFA"
+          },
+          {
+            "label": "Surface moyenne",
+            "amount": "Sur devis"
+          },
+          {
+            "label": "Grande surface",
+            "amount": "Sur devis"
+          }
         ],
         "features": [
           "Installation et maintenance des équipements",
@@ -394,9 +449,18 @@
         "description": "Installation et maintenance de systèmes de détection d'intrusion et d'alarme.",
         "unit": "Tarif indicatif par pack",
         "prices": [
-          {"label": "Petite surface", "amount": "500 000 à 800 000 FCFA"},
-          {"label": "Surface moyenne", "amount": "1 000 000 à 2 500 000 FCFA"},
-          {"label": "Grande surface", "amount": "À partir de 2 500 000 FCFA"}
+          {
+            "label": "Petite surface",
+            "amount": "500 000 à 800 000 FCFA"
+          },
+          {
+            "label": "Surface moyenne",
+            "amount": "1 000 000 à 2 500 000 FCFA"
+          },
+          {
+            "label": "Grande surface",
+            "amount": "À partir de 2 500 000 FCFA"
+          }
         ],
         "features": [
           "Installation des équipements",

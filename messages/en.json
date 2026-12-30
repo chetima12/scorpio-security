@@ -40,6 +40,19 @@
     "electronicDescription": "Video surveillance, remote monitoring and remote security solutions.",
     "learnMore": "Learn more"
   },
+  "OtherActivities": {
+    "eyebrow": "BEYOND SECURITY",
+    "title": "Our other activities",
+    "description": "Alongside its core security business, SCORPIO SARL also operates in other fields.",
+    "btpTitle": "SCORPIO BTP",
+    "btpDescription": "Building, public works and software development.",
+    "sellTitle": "SCORPIO SELL",
+    "sellDescription": "General trading and commercial activities.",
+    "formerTitle": "SCORPIO FORMER",
+    "formerDescription": "Training and skills development.",
+    "previous": "Previous activity",
+    "next": "Next activity"
+  },
   "Commitments": {
     "eyebrow": "OUR COMMITMENTS",
     "title": "Trust is built on the ground.",
@@ -289,8 +302,14 @@
         "description": "Site surveillance, access screening and protection of people and property.",
         "unit": "Monthly rate per guard",
         "prices": [
-          {"label": "Day · 07:00–19:00", "amount": "125,000 XAF"},
-          {"label": "Night · 19:00–07:00", "amount": "135,000 XAF"}
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "125,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "135,000 XAF"
+          }
         ],
         "features": [
           "Security patrols and surveillance",
@@ -304,8 +323,14 @@
         "description": "Enhanced security with risk prevention and incident response assistance.",
         "unit": "Monthly rate per officer",
         "prices": [
-          {"label": "Day · 07:00–19:00", "amount": "185,000 XAF"},
-          {"label": "Night · 19:00–07:00", "amount": "200,000 XAF"}
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "185,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "200,000 XAF"
+          }
         ],
         "features": [
           "Surveillance and risk prevention",
@@ -319,8 +344,14 @@
         "description": "Personal protection based on the required security level and deployment arrangements.",
         "unit": "Monthly rate",
         "prices": [
-          {"label": "Day · 07:00–19:00", "amount": "500,000 XAF"},
-          {"label": "Night · 19:00–07:00", "amount": "700,000 XAF"}
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "500,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "700,000 XAF"
+          }
         ],
         "features": [
           "Close personal protection",
@@ -334,8 +365,14 @@
         "description": "Security escort for events and movements requiring a dedicated arrangement.",
         "unit": "Indicative rate per mission",
         "prices": [
-          {"label": "Day · 07:00–19:00", "amount": "35,000 XAF"},
-          {"label": "Night · 19:00–07:00", "amount": "50,000 XAF"}
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "35,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "50,000 XAF"
+          }
         ],
         "features": [
           "Security escort",
@@ -349,7 +386,10 @@
         "description": "Monitoring of video surveillance systems from a control room.",
         "unit": "Monthly rate per operator and shift",
         "prices": [
-          {"label": "All shifts", "amount": "250,000 XAF"}
+          {
+            "label": "All shifts",
+            "amount": "250,000 XAF"
+          }
         ],
         "features": [
           "Video feed monitoring",
@@ -363,8 +403,14 @@
         "description": "Team coordination and supervision of on-site security operations.",
         "unit": "Monthly rate",
         "prices": [
-          {"label": "Day · 07:00–19:00", "amount": "275,000 XAF"},
-          {"label": "Night · 19:00–07:00", "amount": "300,000 XAF"}
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "275,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "300,000 XAF"
+          }
         ],
         "features": [
           "Security team coordination",
@@ -378,9 +424,18 @@
         "description": "Installation, inspection and maintenance of fire prevention equipment.",
         "unit": "Indicative package rate",
         "prices": [
-          {"label": "Small premises", "amount": "2,500,000 XAF"},
-          {"label": "Medium premises", "amount": "On quotation"},
-          {"label": "Large premises", "amount": "On quotation"}
+          {
+            "label": "Small premises",
+            "amount": "2,500,000 XAF"
+          },
+          {
+            "label": "Medium premises",
+            "amount": "On quotation"
+          },
+          {
+            "label": "Large premises",
+            "amount": "On quotation"
+          }
         ],
         "features": [
           "Equipment installation and maintenance",
@@ -394,9 +449,18 @@
         "description": "Installation and maintenance of intrusion detection and alarm systems.",
         "unit": "Indicative package rate",
         "prices": [
-          {"label": "Small premises", "amount": "500,000–800,000 XAF"},
-          {"label": "Medium premises", "amount": "1,000,000–2,500,000 XAF"},
-          {"label": "Large premises", "amount": "From 2,500,000 XAF"}
+          {
+            "label": "Small premises",
+            "amount": "500,000–800,000 XAF"
+          },
+          {
+            "label": "Medium premises",
+            "amount": "1,000,000–2,500,000 XAF"
+          },
+          {
+            "label": "Large premises",
+            "amount": "From 2,500,000 XAF"
+          }
         ],
         "features": [
           "Equipment installation",
