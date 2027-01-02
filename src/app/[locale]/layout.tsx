@@ -7,7 +7,8 @@ import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import '../globals.css';
+import WhatsAppButton from '@/components/common/WhatsAppButton';
+import ScrollAnimations from '@/components/common/ScrollAnimations';
 
 type Props = {
   children: React.ReactNode;
@@ -28,16 +29,53 @@ export default async function LocaleLayout({children, params}: Props) {
   setRequestLocale(locale);
 
   const messages = await getMessages();
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'SCORPIO SARL',
+    description:
+      locale === 'fr'
+        ? 'Entreprise spécialisée dans la sécurité, la surveillance et la protection au Cameroun.'
+        : 'Company specializing in security, surveillance and protection in Cameroon.',
+    telephone: [
+      '+237682509030',
+      '+237690408319'
+    ],
+    email: [
+      'scorpiosarl44@gmail.com',
+      'charlybipounddamb@yahoo.fr'
+    ],
+    areaServed: {
+      '@type': 'Country',
+      name: 'Cameroon'
+    },
+    knowsAbout: [
+      'Physical security',
+      'Fire prevention',
+      'Event security',
+      'Electronic surveillance',
+      'Access control'
+    ]
+  };
 
   return (
-    <html lang={locale} data-scroll-behavior="smooth">
-      <body>
-        <NextIntlClientProvider messages={messages}>
-          <Header locale={locale} />
-          <main>{children}</main>
-          <Footer locale={locale} />
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <NextIntlClientProvider messages={messages}>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(structuredData).replace(/</g, '\\u003c')
+        }}
+      />
+      <a href="#main-content" className="skip-link">
+        {locale === 'fr' ? 'Aller au contenu principal' : 'Skip to main content'}
+      </a>
+      <Header locale={locale} />
+      <ScrollAnimations />
+      <main id="main-content" tabIndex={-1}>
+        {children}
+      </main>
+      <Footer locale={locale} />
+      <WhatsAppButton locale={locale} />
+    </NextIntlClientProvider>
   );
 }

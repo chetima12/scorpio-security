@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: scorpio-sarl-website
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+
+      - path: /*
+        name: Permissions-Policy
+        value: "camera=(), microphone=(), geolocation=()"

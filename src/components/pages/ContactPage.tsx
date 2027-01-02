@@ -25,7 +25,7 @@ const locations = [
   {city: 'Yaoundé', area: 'Olombé'}
 ];
 
-const phoneNumbers = ['+237 682 509 030', '+237 690 408 319'];
+const phoneNumbers = ['+237 682 509 030', '+237 694 50 10 75'];
 const emailAddresses = ['scorpiosarl44@gmail.com', 'charlybipounddamb@yahoo.fr'];
 
 export default function ContactPage({locale, messages: t}: Props) {
@@ -43,20 +43,36 @@ export default function ContactPage({locale, messages: t}: Props) {
       return;
     }
 
+    if (
+      name.trim().length > 100 ||
+      email.trim().length > 254 ||
+      subject.trim().length > 150 ||
+      message.trim().length > 3000
+    ) {
+      setError(
+        locale === 'fr'
+          ? 'Certains champs dépassent la longueur autorisée.'
+          : 'Some fields exceed the allowed length.'
+      );
+      return;
+    }
+
     setError('');
 
     const whatsappMessage = [
-      'Bonjour SCORPIO SARL,',
+      locale === 'fr'
+        ? 'Bonjour SCORPIO SARL,'
+        : 'Hello SCORPIO SARL,',
       '',
-      `Nom : ${name.trim()}`,
+      `${locale === 'fr' ? 'Nom' : 'Name'} : ${name.trim()}`,
       `E-mail : ${email.trim()}`,
-      `Objet : ${subject.trim()}`,
+      `${locale === 'fr' ? 'Objet' : 'Subject'} : ${subject.trim()}`,
       '',
-      'Message :',
+      `${locale === 'fr' ? 'Message' : 'Message'} :`,
       message.trim()
     ].join('\n');
 
-    const whatsappUrl = `https://wa.me/237682509030?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappUrl = `https://wa.me/237694501075?text=${encodeURIComponent(whatsappMessage)}`;
 
     window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
   }
@@ -146,6 +162,7 @@ export default function ContactPage({locale, messages: t}: Props) {
                 <input
                   id="contact-name"
                   type="text"
+                  maxLength={100}
                   value={name}
                   onChange={(event) => setName(event.target.value)}
                   placeholder={t.namePlaceholder}
@@ -158,6 +175,7 @@ export default function ContactPage({locale, messages: t}: Props) {
                 <input
                   id="contact-email"
                   type="email"
+                  maxLength={254}
                   value={email}
                   onChange={(event) => setEmail(event.target.value)}
                   placeholder={t.emailPlaceholder}
@@ -170,6 +188,7 @@ export default function ContactPage({locale, messages: t}: Props) {
                 <input
                   id="contact-subject"
                   type="text"
+                  maxLength={150}
                   value={subject}
                   onChange={(event) => setSubject(event.target.value)}
                   placeholder={t.subjectPlaceholder}
@@ -181,6 +200,7 @@ export default function ContactPage({locale, messages: t}: Props) {
                 <label htmlFor="contact-message">{t.messageLabel}</label>
                 <textarea
                   id="contact-message"
+                  maxLength={3000}
                   value={message}
                   onChange={(event) => setMessage(event.target.value)}
                   placeholder={t.messagePlaceholder}

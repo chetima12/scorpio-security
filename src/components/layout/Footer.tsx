@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import {getTranslations} from 'next-intl/server';
+import {Mail, Phone} from 'lucide-react';
 
 type Props = { locale: 'fr' | 'en' };
 
@@ -14,6 +15,8 @@ export default async function Footer({locale}: Props) {
     {href: `/${locale}/${locale === 'fr' ? 'a-propos' : 'about'}`, label: nav('about')},
     {href: `/${locale}/services`, label: nav('services')},
     {href: `/${locale}/${locale === 'fr' ? 'realisations' : 'projects'}`, label: nav('projects')},
+    {href: `/${locale}/${locale === 'fr' ? 'offres' : 'offers'}`, label: locale === 'fr' ? 'Offres & Tarifs' : 'Offers & Pricing'},
+    {href: `/${locale}/${locale === 'fr' ? 'espace-publicitaire' : 'advertising-space'}`, label: locale === 'fr' ? 'Espace publicitaire' : 'Advertising Space'},
     {href: `/${locale}/contact`, label: nav('contact')}
   ];
 
@@ -72,10 +75,25 @@ export default async function Footer({locale}: Props) {
 
         <div className="footer-column footer-contact">
           <h3>{t('contact')}</h3>
-          <a href="tel:+237682509030">+237 682 509 030</a>
-          <a href="tel:+237690408319">+237 690 408 319</a>
-          <a href="mailto:charlybipounddamb@yahoo.fr">charlybipounddamb@yahoo.fr</a>
-          <a href="mailto:scorpiosarl44@gmail.com">scorpiosarl44@gmail.com</a>
+          <a href="tel:+237682509030" className="footer-contact-link">
+            <Phone size={16} aria-hidden="true" />
+            <span>+237 682 509 030</span>
+          </a>
+
+          <a href="tel:+237690408319" className="footer-contact-link">
+            <Phone size={16} aria-hidden="true" />
+            <span>+237 690 408 319</span>
+          </a>
+
+          <a href="mailto:charlybipounddamb@yahoo.fr" className="footer-contact-link">
+            <Mail size={16} aria-hidden="true" />
+            <span>charlybipounddamb@yahoo.fr</span>
+          </a>
+
+          <a href="mailto:scorpiosarl44@gmail.com" className="footer-contact-link">
+            <Mail size={16} aria-hidden="true" />
+            <span>scorpiosarl44@gmail.com</span>
+          </a>
 
           <h3 className="footer-locations-title">
             {locale === 'fr' ? 'Nos implantations' : 'Our locations'}

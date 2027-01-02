@@ -4,6 +4,7 @@ import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {notFound} from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import {
   ShieldCheck,
   Flame,
@@ -22,6 +23,7 @@ const services = [
   {
     key: 'physical',
     icon: ShieldCheck,
+    image: '/images/services/01-surveillance-scorpio.jpg',
     number: '01',
     color: 'blue',
     items: ['guarding', 'access', 'stores', 'canine']
@@ -29,6 +31,7 @@ const services = [
   {
     key: 'prevention',
     icon: Flame,
+    image: '/images/services/02-prevention-incendie-scorpio.jpg',
     number: '02',
     color: 'red',
     items: ['fire', 'alarms', 'verification', 'firstAid']
@@ -36,6 +39,7 @@ const services = [
   {
     key: 'events',
     icon: CalendarDays,
+    image: '/images/services/03-protection-evenementielle-scorpio.jpg',
     number: '03',
     color: 'blue',
     items: ['events', 'bodyguard', 'vip']
@@ -43,6 +47,7 @@ const services = [
   {
     key: 'electronic',
     icon: Cctv,
+    image: '/images/services/04-surveillance-electronique-scorpio.jpg',
     number: '04',
     color: 'red',
     items: ['cctv', 'monitoring']
@@ -91,8 +96,11 @@ export default async function ServicesPage({params}: Props) {
       <section className="services-overview section-padding">
         <div className="container">
           <div className="section-heading services-heading">
-            <span className="eyebrow">{t('overviewEyebrow')}</span>
-            <h2>{t('overviewTitle')}</h2>
+            <div className="services-heading-title">
+              <span className="eyebrow">{t('overviewEyebrow')}</span>
+              <h2>{t('overviewTitle')}</h2>
+            </div>
+
             <p>{t('overviewDescription')}</p>
           </div>
 
@@ -102,6 +110,14 @@ export default async function ServicesPage({params}: Props) {
 
               return (
                 <article className="service-detail-card" key={service.key}>
+                  <Image
+                    src={service.image}
+                    alt={t(`${service.key}.title`)}
+                    width={764}
+                    height={508}
+                    className={`service-detail-image ${service.key === "physical" ? "service-detail-image-portrait" : ""}`}
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
                   <div className="service-detail-top">
                     <span className="service-number">{service.number}</span>
                     <div className={`service-detail-icon ${service.color}`}>

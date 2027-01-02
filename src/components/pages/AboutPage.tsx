@@ -75,8 +75,11 @@ export default async function AboutPage({locale}: Props) {
       <section className="about-values section-padding">
         <div className="container">
           <div className="section-heading about-heading">
-            <span className="eyebrow">{t('valuesEyebrow')}</span>
-            <h2>{t('valuesTitle')}</h2>
+            <div className="about-heading-title">
+              <span className="eyebrow">{t('valuesEyebrow')}</span>
+              <h2>{t('valuesTitle')}</h2>
+            </div>
+
             <p>{t('valuesDescription')}</p>
           </div>
 

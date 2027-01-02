@@ -57,7 +57,7 @@ Les routes SEO sont `/robots.txt` et `/sitemap.xml`.
 ## Ressources visuelles
 
 - Logo : `public/logo/scorpio-logo.webp`
-- Image Open Graph : `public/og/scorpio-security-og.png`
+- Image Open Graph : `public/og/scorpio-security-og.jpg`
 
 ## Déploiement
 

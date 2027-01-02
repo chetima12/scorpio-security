@@ -7,6 +7,8 @@
     "home": "Home",
     "about": "About us",
     "services": "Our services",
+    "offers": "Offers & Pricing",
+    "advertising": "Advertising Space",
     "projects": "Projects",
     "contact": "Contact",
     "quote": "Request a quote"
@@ -38,6 +40,19 @@
     "electronicDescription": "Video surveillance, remote monitoring and remote security solutions.",
     "learnMore": "Learn more"
   },
+  "OtherActivities": {
+    "eyebrow": "BEYOND SECURITY",
+    "title": "Our other activities",
+    "description": "Alongside its core security business, SCORPIO SARL also operates in other fields.",
+    "btpTitle": "SCORPIO BTP",
+    "btpDescription": "Building, public works and software development.",
+    "sellTitle": "SCORPIO SELL",
+    "sellDescription": "General trading and commercial activities.",
+    "formerTitle": "SCORPIO FORMER",
+    "formerDescription": "Training and skills development.",
+    "previous": "Previous activity",
+    "next": "Next activity"
+  },
   "Commitments": {
     "eyebrow": "OUR COMMITMENTS",
     "title": "Trust is built on the ground.",
@@ -45,6 +60,15 @@
     "responsiveness": "Responsiveness",
     "discretion": "Discretion",
     "reliability": "Reliability"
+  },
+  "Coverage": {
+    "eyebrow": "OUR PRESENCE IN CAMEROON",
+    "title": "Our areas of operation",
+    "description": "SCORPIO SARL supports its clients in several strategic areas of Cameroon.",
+    "douala": "Industrial Zone",
+    "kribi": "Mpangou",
+    "yaounde": "Olombé",
+    "availability": "Local presence to support your security needs."
   },
   "CTA": {
     "title": "Let's talk about your security.",
@@ -250,5 +274,248 @@
     "ctaDescription": "Contact our team to describe your environment and discuss the services that may be suitable.",
     "ctaButton": "Contact us",
     "home": "Home"
+  },
+  "OffersPage": {
+    "metaTitle": "Offers & Pricing | SCORPIO SARL",
+    "metaDescription": "Explore indicative pricing for SCORPIO SARL security, surveillance and protection services in Cameroon.",
+    "eyebrow": "OUR OFFERS & PRICING",
+    "title": "Security solutions tailored to your budget.",
+    "intro": "Explore our indicative rates for security and protection services. Each assignment is assessed according to your specific requirements.",
+    "home": "Home",
+    "breadcrumb": "Offers & Pricing",
+    "noticeTitle": "Indicative rates, tailored quotations",
+    "noticeDescription": "The prices shown are indicative and may vary depending on the site, working hours, staffing levels and service conditions. A detailed quotation will be prepared after reviewing your request.",
+    "overviewEyebrow": "OUR SERVICES",
+    "overviewTitle": "Explore our indicative rates",
+    "overviewDescription": "Our offers cover manned security, close protection, event escort and electronic security solutions.",
+    "monthly": "Monthly rate",
+    "perMission": "Per mission",
+    "onQuote": "On quotation",
+    "dayShift": "Day shift · 07:00–19:00",
+    "nightShift": "Night shift · 19:00–07:00",
+    "featuresTitle": "Included services",
+    "priceNegotiation": "Our prices are slightly negotiable depending on the type of service and the client's needs.",
+    "offers": [
+      {
+        "icon": "security",
+        "title": "Security Guard",
+        "description": "Site surveillance, access screening and protection of people and property.",
+        "unit": "Monthly rate per guard",
+        "prices": [
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "125,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "135,000 XAF"
+          }
+        ],
+        "features": [
+          "Security patrols and surveillance",
+          "Access control and screening",
+          "Logbook management and reporting"
+        ]
+      },
+      {
+        "icon": "intervention",
+        "title": "Security Response Officer",
+        "description": "Enhanced security with risk prevention and incident response assistance.",
+        "unit": "Monthly rate per officer",
+        "prices": [
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "185,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "200,000 XAF"
+          }
+        ],
+        "features": [
+          "Surveillance and risk prevention",
+          "Access control and incident reporting",
+          "Fire assistance and first aid"
+        ]
+      },
+      {
+        "icon": "protection",
+        "title": "Close Protection",
+        "description": "Personal protection based on the required security level and deployment arrangements.",
+        "unit": "Monthly rate",
+        "prices": [
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "500,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "700,000 XAF"
+          }
+        ],
+        "features": [
+          "Close personal protection",
+          "Mission-specific arrangements",
+          "Preliminary needs assessment"
+        ]
+      },
+      {
+        "icon": "events",
+        "title": "Event Escort",
+        "description": "Security escort for events and movements requiring a dedicated arrangement.",
+        "unit": "Indicative rate per mission",
+        "prices": [
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "35,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "50,000 XAF"
+          }
+        ],
+        "features": [
+          "Security escort",
+          "Risk prevention",
+          "Security arrangement coordination"
+        ]
+      },
+      {
+        "icon": "cctv",
+        "title": "CCTV Operator",
+        "description": "Monitoring of video surveillance systems from a control room.",
+        "unit": "Monthly rate per operator and shift",
+        "prices": [
+          {
+            "label": "All shifts",
+            "amount": "250,000 XAF"
+          }
+        ],
+        "features": [
+          "Video feed monitoring",
+          "Surveillance log management",
+          "Incident reporting and archiving"
+        ]
+      },
+      {
+        "icon": "supervision",
+        "title": "Security Supervisor / Site Manager",
+        "description": "Team coordination and supervision of on-site security operations.",
+        "unit": "Monthly rate",
+        "prices": [
+          {
+            "label": "Day · 07:00–19:00",
+            "amount": "275,000 XAF"
+          },
+          {
+            "label": "Night · 19:00–07:00",
+            "amount": "300,000 XAF"
+          }
+        ],
+        "features": [
+          "Security team coordination",
+          "Service quality monitoring",
+          "Report and incident follow-up"
+        ]
+      },
+      {
+        "icon": "fire",
+        "title": "Fire Safety and Prevention",
+        "description": "Installation, inspection and maintenance of fire prevention equipment.",
+        "unit": "Indicative package rate",
+        "prices": [
+          {
+            "label": "Small premises",
+            "amount": "2,500,000 XAF"
+          },
+          {
+            "label": "Medium premises",
+            "amount": "On quotation"
+          },
+          {
+            "label": "Large premises",
+            "amount": "On quotation"
+          }
+        ],
+        "features": [
+          "Equipment installation and maintenance",
+          "Fire extinguisher and detection system checks",
+          "Evacuation and fire prevention training"
+        ]
+      },
+      {
+        "icon": "alarm",
+        "title": "Alarm Systems",
+        "description": "Installation and maintenance of intrusion detection and alarm systems.",
+        "unit": "Indicative package rate",
+        "prices": [
+          {
+            "label": "Small premises",
+            "amount": "500,000–800,000 XAF"
+          },
+          {
+            "label": "Medium premises",
+            "amount": "1,000,000–2,500,000 XAF"
+          },
+          {
+            "label": "Large premises",
+            "amount": "From 2,500,000 XAF"
+          }
+        ],
+        "features": [
+          "Equipment installation",
+          "Connection to a 24/7 monitoring centre",
+          "Periodic inspection and maintenance"
+        ]
+      }
+    ],
+    "conditionsEyebrow": "IMPORTANT INFORMATION",
+    "conditionsTitle": "Offer conditions",
+    "conditions": [
+      "Security personnel rates are monthly, except event escort, which is charged per mission.",
+      "Fire safety and alarm system prices are indicative package rates.",
+      "Working hours, staffing levels and site requirements must be confirmed when preparing the quotation.",
+      "All services are subject to a preliminary assessment and commercial confirmation."
+    ],
+    "ctaEyebrow": "YOUR PROJECT",
+    "ctaTitle": "Need a security solution tailored to your site?",
+    "ctaDescription": "Contact our team to discuss your requirements and receive a personalised commercial proposal.",
+    "ctaButton": "Request a quotation"
+  },
+  "AdvertisingPage": {
+    "metaTitle": "Advertising Space | SCORPIO SARL",
+    "metaDescription": "Discover SCORPIO SARL's communication materials and visuals, showcasing our security and protection services in Cameroon.",
+    "eyebrow": "ADVERTISING SPACE",
+    "title": "SCORPIO SARL's commitment, in pictures.",
+    "intro": "Discover our company, our teams and our solutions dedicated to security and protection.",
+    "home": "Home",
+    "breadcrumb": "Advertising Space",
+    "galleryTitle": "Our communication materials",
+    "galleryDescription": "A visual presentation of our commitment, our teams and the services we provide.",
+    "images": [
+      {
+        "title": "Integrated Security",
+        "description": "Coordinated solutions to strengthen the security of sites and people.",
+        "alt": "SCORPIO SARL visual about integrated security"
+      },
+      {
+        "title": "Our Security Officers",
+        "description": "Professional officers committed to protecting people and property.",
+        "alt": "Security officer in professional uniform"
+      },
+      {
+        "title": "Introducing SCORPIO SARL",
+        "description": "Discover our company, our areas of expertise and our contact details.",
+        "alt": "SCORPIO SARL company presentation poster"
+      },
+      {
+        "title": "SCORPIO Security Officer",
+        "description": "Professional officers in uniform, committed to providing surveillance and protecting people and property.",
+        "alt": "SCORPIO security officer wearing a yellow uniform"
+      }
+    ],
+    "ctaTitle": "Looking for security or protection services?",
+    "ctaDescription": "Our team is available to assess your requirements and propose a suitable solution.",
+    "ctaButton": "Contact us"
   }
 }

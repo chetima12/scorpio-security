@@ -1,8 +1,10 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import type {Metadata} from 'next';
 import {hasLocale} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {createPageMetadata} from '@/lib/seo';
+import OtherActivitiesSlider from '@/components/home/OtherActivitiesSlider';
 import {notFound} from 'next/navigation';
 import {routing} from '@/i18n/routing';
 import {
@@ -53,13 +55,15 @@ export default async function HomePage({params}: Props) {
   const hero = await getTranslations('Hero');
   const trust = await getTranslations('Trust');
   const services = await getTranslations('Services');
+  const otherActivities = await getTranslations('OtherActivities');
   const commitments = await getTranslations('Commitments');
+  const coverage = await getTranslations('Coverage');
   const cta = await getTranslations('CTA');
   const serviceItems = [
-    {icon: ShieldCheck, title: services('physical'), description: services('physicalDescription'), number: '01'},
-    {icon: Flame, title: services('prevention'), description: services('preventionDescription'), number: '02'},
-    {icon: Users, title: services('events'), description: services('eventsDescription'), number: '03'},
-    {icon: Camera, title: services('electronic'), description: services('electronicDescription'), number: '04'}
+    {icon: ShieldCheck, title: services('physical'), description: services('physicalDescription'), number: '01', image: '/images/services/01-surveillance-scorpio.jpg'},
+    {icon: Flame, title: services('prevention'), description: services('preventionDescription'), number: '02', image: '/images/services/02-prevention-incendie-scorpio.jpg'},
+    {icon: Users, title: services('events'), description: services('eventsDescription'), number: '03', image: '/images/services/03-protection-evenementielle-scorpio.jpg'},
+    {icon: Camera, title: services('electronic'), description: services('electronicDescription'), number: '04', image: '/images/services/04-surveillance-electronique-scorpio.jpg'}
   ];
 
   const values = [
@@ -72,6 +76,20 @@ export default async function HomePage({params}: Props) {
   return (
     <>
       <section className="hero">
+        <div className="hero-background">
+          <Image
+            src="/images/services/01-surveillance-scorpio.jpg"
+            alt={
+              locale === 'fr'
+                ? 'Agent de sécurité SCORPIO SARL en uniforme'
+                : 'SCORPIO SARL security officer in uniform'
+            }
+            fill
+            priority
+            sizes="100vw"
+            className="hero-background-image"
+          />
+        </div>
         <div className="hero-pattern" />
         <div className="container hero-content">
           <div className="hero-copy">
@@ -103,22 +121,6 @@ export default async function HomePage({params}: Props) {
             </div>
           </div>
 
-          <div className="hero-visual">
-            <div className="hero-visual-frame">
-              <div className="visual-crosshair">S</div>
-              <div className="visual-caption">
-                <span>SCORPIO SARL</span>
-                <small>SECURITY & PROTECTION</small>
-              </div>
-            </div>
-            <div className="hero-floating-card">
-              <ShieldCheck size={27} />
-              <div>
-                <strong>PROTECTION</strong>
-                <span>Professional security</span>
-              </div>
-            </div>
-          </div>
         </div>
 
         <div className="hero-bottom-line">
@@ -148,8 +150,16 @@ export default async function HomePage({params}: Props) {
           </div>
 
           <div className="services-grid">
-            {serviceItems.map(({icon: Icon, title, description, number}) => (
+            {serviceItems.map(({icon: Icon, title, description, number, image}) => (
               <article className="service-card" key={number}>
+                <Image
+                  src={image}
+                  alt={title}
+                  width={764}
+                  height={508}
+                  className={`service-card-image ${image === "/images/services/01-surveillance-scorpio.jpg" ? "service-card-image-portrait" : ""}`}
+                  sizes="(max-width: 768px) 100vw, 25vw"
+                />
                 <div className="service-card-top">
                   <span>{number}</span>
                   <Icon size={30} strokeWidth={1.5} />
@@ -164,6 +174,34 @@ export default async function HomePage({params}: Props) {
           </div>
         </div>
       </section>
+
+      <OtherActivitiesSlider
+        eyebrow={otherActivities('eyebrow')}
+        title={otherActivities('title')}
+        description={otherActivities('description')}
+        previousLabel={otherActivities('previous')}
+        nextLabel={otherActivities('next')}
+        activities={[
+          {
+            name: otherActivities('btpTitle'),
+            description: otherActivities('btpDescription'),
+            image: '/images/activities/scorpio-btp.jpg',
+            alt: otherActivities('btpTitle')
+          },
+          {
+            name: otherActivities('sellTitle'),
+            description: otherActivities('sellDescription'),
+            image: '/images/activities/scorpio-sell.jpg',
+            alt: otherActivities('sellTitle')
+          },
+          {
+            name: otherActivities('formerTitle'),
+            description: otherActivities('formerDescription'),
+            image: '/images/activities/scorpio-former.jpg',
+            alt: otherActivities('formerTitle')
+          }
+        ]}
+      />
 
       <section className="commitments-section section-padding">
         <div className="container">
@@ -183,6 +221,43 @@ export default async function HomePage({params}: Props) {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="coverage-section section-padding">
+        <div className="container">
+          <div className="coverage-heading">
+            <div className="eyebrow">
+              <span />
+              {coverage('eyebrow')}
+            </div>
+            <h2>{coverage('title')}</h2>
+            <p>{coverage('description')}</p>
+          </div>
+
+          <div className="coverage-grid">
+            <article className="coverage-card">
+              <span className="coverage-number">01</span>
+              <h3>Douala</h3>
+              <p>{coverage('douala')}</p>
+            </article>
+
+            <article className="coverage-card">
+              <span className="coverage-number">02</span>
+              <h3>Kribi</h3>
+              <p>{coverage('kribi')}</p>
+            </article>
+
+            <article className="coverage-card">
+              <span className="coverage-number">03</span>
+              <h3>Yaoundé</h3>
+              <p>{coverage('yaounde')}</p>
+            </article>
+          </div>
+
+          <p className="coverage-availability">
+            {coverage('availability')}
+          </p>
         </div>
       </section>
 
